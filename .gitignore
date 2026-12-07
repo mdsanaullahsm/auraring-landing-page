@@ -1,0 +1,42 @@
+# Ignore zip distribution files & paid commercial deliverables
+auraring-commercial-package.zip
+*.zip
+*.xlsx
+*.xls
+*.pdf
+*.docx
+*.doc
+*.pptx
+products/*/*.html
+products/*/*.js
+products/*/*.css
+products/*/*.md
+products/*/assets/
+products/*/templates/
+products/*/01_*
+products/*/02_*
+products/*/03_*
+products/*/04_*
+products/*/05_*
+Access-Your-Template.html
+Commercial-License.txt
+*Package/
+*Deliverable/
+
+# Sensitive configs, blueprints & internal scripts
+GEMINI.md
+*.py
+*-demo.html
+documentation/
+marketplace-listing-guide.md
+licensing.txt
+*.json
+.gemini/
+scratch/
+automation_config.py
+*.env
+__pycache__/
+
+# OS artifacts
+Thumbs.db
+.DS_Store
