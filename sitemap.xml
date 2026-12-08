@@ -2,159 +2,633 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
-    <loc>https://mdsanaullahsm.github.io/auraring-landing-page/</loc>
-    <lastmod>2026-11-23</lastmod>
-    <changefreq>daily</changefreq>
+    <loc>https://mdsanaullahsm.github.io/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
-      <image:loc>https://raw.githubusercontent.com/mdsanaullahsm/auraring-landing-page/main/products/real-estate-marketing-kit/cover-v2.png</image:loc>
-      <image:title>The Estate — Luxury Real Estate Marketing Kit</image:title>
-      <image:caption>The Estate — Luxury Real Estate Marketing Kit — Commercial Canva suite and digital product package by SM Studio.</image:caption>
+      <image:loc>https://mdsanaullahsm.github.io/products/01_real-estate-marketing-kit/cover-v2.png</image:loc>
+      <image:title>The Estate — Luxury Real Estate Marketing &amp; Closing Suite</image:title>
+      <image:caption>Win more listings with a luxury IG flyer suite, a widescreen listing presentation, a 3-tab Marketing ROI &amp; VIP open-house pipeline model, and 5 realtor Word documents.</image:caption>
     </image:image>
     <image:image>
-      <image:loc>https://raw.githubusercontent.com/mdsanaullahsm/auraring-landing-page/main/products/startup-pitch-deck/cover-v2.png</image:loc>
-      <image:title>The Pitch — Tech Startup Investor Pitch Deck</image:title>
-      <image:caption>The Pitch — Tech Startup Investor Pitch Deck — Commercial Canva suite and digital product package by SM Studio.</image:caption>
+      <image:loc>https://mdsanaullahsm.github.io/products/02_auraring-landing-page/cover-v2.png</image:loc>
+      <image:title>AuraRing — Luxury Smart Health Ring Web Theme</image:title>
+      <image:caption>Clean modular storefront for DTC wearables: external style.css &amp; main.js, 10 intrinsic SVGs, 4 titanium finish switchers, 390px mobile-audited caliper &amp; NORDIC10 drawer.</image:caption>
     </image:image>
     <image:image>
-      <image:loc>https://raw.githubusercontent.com/mdsanaullahsm/auraring-landing-page/main/products/freelance-client-proposal/cover-v2.png</image:loc>
-      <image:title>The Close — Client Proposal &amp; Legal Contract</image:title>
-      <image:caption>The Close — Client Proposal &amp; Legal Contract — Commercial Canva suite and digital product package by SM Studio.</image:caption>
+      <image:loc>https://mdsanaullahsm.github.io/products/03_startup-pitch-deck/cover-v2.png</image:loc>
+      <image:title>The Pitch — Seed to Series A Startup Pitch Deck</image:title>
+      <image:caption>Institutional fundraising system with Canva-import 10-slide .pptx &amp; printable PDF, permanent Google Slides &amp; SaaS Cap Table (/copy), plus 5 distinct Investor Word/PDF docs.</image:caption>
     </image:image>
     <image:image>
-      <image:loc>https://raw.githubusercontent.com/mdsanaullahsm/auraring-landing-page/main/products/social-media-carousel-kit/cover-v2.png</image:loc>
-      <image:title>The Creator — Viral Instagram Carousel &amp; Story Kit</image:title>
-      <image:caption>The Creator — Viral Instagram Carousel &amp; Story Kit — Commercial Canva suite and digital product package by SM Studio.</image:caption>
+      <image:loc>https://mdsanaullahsm.github.io/products/04_freelance-client-proposal/cover-v2.png</image:loc>
+      <image:title>The Close — Client Proposal &amp; SOW Suite</image:title>
+      <image:caption>Close $6.5K–$28.5K retainers with a Canva-import 5-slide proposal .pptx &amp; Google Slides (/copy), 5 distinct MSA/SOW/Change Order Word &amp; Fillable PDFs, plus 3-Tab Margin Excel.</image:caption>
     </image:image>
     <image:image>
-      <image:loc>https://raw.githubusercontent.com/mdsanaullahsm/auraring-landing-page/main/products/minimalist-habit-tracker/cover-v2.png</image:loc>
+      <image:loc>https://mdsanaullahsm.github.io/products/05_social-media-carousel-kit/cover-v2.png</image:loc>
+      <image:title>The Creator — Authority Carousel &amp; Hook Kit</image:title>
+      <image:caption>8-slide Canva-import 1080×1350 Authority Carousel .pptx &amp; PDF, permanent Google Slides &amp; 3-Tab ManyChat DM Funnel Sheets (/copy), plus 5 distinct Strategy Word/PDFs.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://mdsanaullahsm.github.io/products/06_nova-saas-theme/cover-v2.png</image:loc>
+      <image:title>Nova — Premium SaaS &amp; Tech Startup Landing Page</image:title>
+      <image:caption>Modular HTML5, external CSS3/JS dark &amp; light mode theme engineered for B2B SaaS, APIs, and dev tools. Includes interactive ROI pricing slider and telemetry preview.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://mdsanaullahsm.github.io/products/07_minimalist-habit-tracker/cover-v2.png</image:loc>
       <image:title>Minimalist Daily Habit &amp; Goal Tracker 2026</image:title>
-      <image:caption>Minimalist Daily Habit &amp; Goal Tracker 2026 — Commercial Canva suite and digital product package by SM Studio.</image:caption>
+      <image:caption>Scandinavian 90-day identity execution suite featuring Canva-ready 6-page printables (.pptx + PDF), 1-click Google Slides &amp; 3-Tab Habit Sheets, plus 5 Word &amp; Fillable PDFs.</image:caption>
     </image:image>
     <image:image>
-      <image:loc>https://raw.githubusercontent.com/mdsanaullahsm/auraring-landing-page/main/products/executive-ats-resume/cover-v2.png</image:loc>
-      <image:title>The Executive — Modern ATS Resume Suite</image:title>
-      <image:caption>The Executive — Modern ATS Resume Suite — Commercial Canva suite and digital product package by SM Studio.</image:caption>
+      <image:loc>https://mdsanaullahsm.github.io/products/08_smallbiz-landing-kit/cover-v2.png</image:loc>
+      <image:title>Small Business Kit — 5 Responsive HTML Themes</image:title>
+      <image:caption>All-in-one modular website kit with 5 standalone niche starters for Creative Agencies, IT Advisors, Artisanal Bistros, Legal Counsel, and Custom Contractors.</image:caption>
     </image:image>
     <image:image>
-      <image:loc>https://raw.githubusercontent.com/mdsanaullahsm/auraring-landing-page/main/products/wealth-matrix-finance-tracker/cover-v2.png</image:loc>
-      <image:title>The Wealth Matrix — 2026 Personal Finance &amp; Net Worth OS</image:title>
-      <image:caption>The Wealth Matrix — 2026 Personal Finance &amp; Net Worth OS — Commercial Canva suite and digital product package by SM Studio.</image:caption>
+      <image:loc>https://mdsanaullahsm.github.io/products/09_executive-ats-resume/cover-v2.png</image:loc>
+      <image:title>The Executive — Modern ATS-Friendly Resume Suite</image:title>
+      <image:caption>Engineered for 99.8% ATS parsing compliance and board readiness: Canva-ready 3-layout .pptx &amp; PDF, Google Slides &amp; 4-Yr Comp Sheets, plus 5 C-Suite Word &amp; Fillable PDFs.</image:caption>
     </image:image>
     <image:image>
-      <image:loc>https://raw.githubusercontent.com/mdsanaullahsm/auraring-landing-page/main/products/course-master-presentation-deck/cover-v2.png</image:loc>
-      <image:title>The Course Master — 25-Slide Webinar &amp; Masterclass Deck</image:title>
-      <image:caption>The Course Master — 25-Slide Webinar &amp; Masterclass Deck — Commercial Canva suite and digital product package by SM Studio.</image:caption>
+      <image:loc>https://mdsanaullahsm.github.io/products/10_wedding-budget-simulator/cover-v2.png</image:loc>
+      <image:title>Wedding Budget &amp; Event Planning Spreadsheet</image:title>
+      <image:caption>Complete $65,000 event budgeting suite: Canva-ready editorial workbook (.pptx + PDF), 1-click Google Slides &amp; 3-Tab Catering Simulator Sheets, plus 5 planner Word &amp; Fillable PDFs.</image:caption>
     </image:image>
     <image:image>
-      <image:loc>https://raw.githubusercontent.com/mdsanaullahsm/auraring-landing-page/main/products/monogram-wedding-stationery-suite/cover-v2.png</image:loc>
-      <image:title>The Monogram — Luxury Wedding Invitation &amp; Event Suite</image:title>
-      <image:caption>The Monogram — Luxury Wedding Invitation &amp; Event Suite — Commercial Canva suite and digital product package by SM Studio.</image:caption>
+      <image:loc>https://mdsanaullahsm.github.io/products/11_wealth-matrix-finance-tracker/cover-v2.png</image:loc>
+      <image:title>Wealth Matrix — Personal Net Worth &amp; Finance Tracker</image:title>
+      <image:caption>Command your $520K balance sheet, 50/20/30 payday cash flow, avalanche debt payoff &amp; 4% FIRE runway without expiring Canva Team links.</image:caption>
     </image:image>
     <image:image>
-      <image:loc>https://raw.githubusercontent.com/mdsanaullahsm/auraring-landing-page/main/products/75-day-transformation-blueprint/cover-v2.png</image:loc>
-      <image:title>The 75-Day Blueprint — Transformation &amp; Fitness Journal</image:title>
-      <image:caption>The 75-Day Blueprint — Transformation &amp; Fitness Journal — Commercial Canva suite and digital product package by SM Studio.</image:caption>
+      <image:loc>https://mdsanaullahsm.github.io/products/12_course-master-presentation-deck/cover-v2.png</image:loc>
+      <image:title>Course Master — Flagship Workshop Slide Suite</image:title>
+      <image:caption>Package your signature workshop with an 8-page dark/copper Canva deck, complete 25-slide presenter script docs, Google Slides &amp; 8.37x+ ROAS funnel Sheets.</image:caption>
     </image:image>
     <image:image>
-      <image:loc>https://raw.githubusercontent.com/mdsanaullahsm/auraring-landing-page/main/products/brand-bible-guidelines-deck/cover-v2.png</image:loc>
+      <image:loc>https://mdsanaullahsm.github.io/products/13_monogram-wedding-stationery-suite/cover-v2.png</image:loc>
+      <image:title>The Monogram — Heirloom Wedding Stationery Suite</image:title>
+      <image:caption>Unified E&amp;J letterpress Save-the-Date, 5x7 invitation, weekend card &amp; RSVP suite across 300 DPI Canva PDF, Verified Figma, Google Slides &amp; 5 Word/PDFs.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://mdsanaullahsm.github.io/products/14_75-day-transformation-blueprint/cover-v2.png</image:loc>
+      <image:title>75-Day Transformation &amp; Performance Protocol</image:title>
+      <image:caption>Scandinavian Days 01–75 streak matrix paired with Katch-McArdle macro calibration (2,365 kcal), progressive hypertrophy &amp; thermal contrast tracking.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://mdsanaullahsm.github.io/products/15_apex-wealth-landing-theme/cover-v2.png</image:loc>
+      <image:title>Apex Wealth — Private Advisory Landing Theme</image:title>
+      <image:caption>Institutional family-office HTML5 theme with external CSS3/JS, 5 bespoke SVGs, Dark/Ivory toggle, interactive 10Y compounding calculator &amp; 390px drawer.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://mdsanaullahsm.github.io/products/16_brand-bible-guidelines-deck/cover-v2.png</image:loc>
       <image:title>The Brand Bible — Minimalist Brand Identity &amp; Guidelines Suite</image:title>
-      <image:caption>The Brand Bible — Minimalist Brand Identity &amp; Guidelines Suite — Commercial Canva suite and digital product package by SM Studio.</image:caption>
+      <image:caption>Deliver agency-grade brand manuals fast: 8-page architectural Canva PDF, Google Slides, 3-Tab WCAG/Rollout Sheets (/copy), 5 Word manuals &amp; 89-field Fillable PDFs.</image:caption>
     </image:image>
     <image:image>
-      <image:loc>https://raw.githubusercontent.com/mdsanaullahsm/auraring-landing-page/main/products/creator-sponsorship-media-kit/cover-v2.png</image:loc>
+      <image:loc>https://mdsanaullahsm.github.io/products/17_creator-sponsorship-media-kit/cover-v2.png</image:loc>
       <image:title>Creator Sponsorship &amp; Brand Deal Media Kit (2 &amp; 4 Pages)</image:title>
-      <image:caption>Creator Sponsorship &amp; Brand Deal Media Kit (2 &amp; 4 Pages) — Commercial Canva suite and digital product package by SM Studio.</image:caption>
+      <image:caption>Close $2k-$10k brand deals cleanly: rebuilt 4-page creator media kit PDF, 3-tab CPM &amp; bundle rate calculator Sheets, outreach scripts &amp; usage IO agreements.</image:caption>
     </image:image>
     <image:image>
-      <image:loc>https://raw.githubusercontent.com/mdsanaullahsm/auraring-landing-page/main/products/solopreneur-crm-pipeline/cover-v2.png</image:loc>
+      <image:loc>https://mdsanaullahsm.github.io/products/18_solopreneur-crm-pipeline/cover-v2.png</image:loc>
       <image:title>Solopreneur CRM &amp; Client Deal Flow Pipeline System</image:title>
-      <image:caption>Solopreneur CRM &amp; Client Deal Flow Pipeline System — Commercial Canva suite and digital product package by SM Studio.</image:caption>
+      <image:caption>Probability-weighted sales CRM pipeline, 100-pt BANT qualification scorecard, discovery call battlecard &amp; retainer expansion dashboard across Sheets &amp; Canva.</image:caption>
     </image:image>
     <image:image>
-      <image:loc>https://raw.githubusercontent.com/mdsanaullahsm/auraring-landing-page/main/products/auraring-landing-page/cover-v2.png</image:loc>
-      <image:title>AuraRing — Luxury Smart Health Ring Landing Page</image:title>
-      <image:caption>AuraRing — Luxury Smart Health Ring Landing Page — Commercial Canva suite and digital product package by SM Studio.</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://raw.githubusercontent.com/mdsanaullahsm/auraring-landing-page/main/products/nova-saas-theme/cover-v2.png</image:loc>
-      <image:title>Nova SaaS — Modern Micro-SaaS Landing Page Theme</image:title>
-      <image:caption>Nova SaaS — Modern Micro-SaaS Landing Page Theme — Commercial Canva suite and digital product package by SM Studio.</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://raw.githubusercontent.com/mdsanaullahsm/auraring-landing-page/main/products/smallbiz-landing-kit/cover-v2.png</image:loc>
-      <image:title>Small Business 5-in-1 Responsive Landing Kit</image:title>
-      <image:caption>Small Business 5-in-1 Responsive Landing Kit — Commercial Canva suite and digital product package by SM Studio.</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://raw.githubusercontent.com/mdsanaullahsm/auraring-landing-page/main/products/wedding-budget-simulator/cover-v2.png</image:loc>
-      <image:title>Luxury Wedding Budget Spreadsheet &amp; Simulator</image:title>
-      <image:caption>Luxury Wedding Budget Spreadsheet &amp; Simulator — Commercial Canva suite and digital product package by SM Studio.</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://raw.githubusercontent.com/mdsanaullahsm/auraring-landing-page/main/products/apex-wealth-landing-theme/cover-v2.png</image:loc>
-      <image:title>Apex Wealth — Luxury FinTech &amp; Private Banking Web Theme</image:title>
-      <image:caption>Apex Wealth — Luxury FinTech &amp; Private Banking Web Theme — Commercial Canva suite and digital product package by SM Studio.</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://raw.githubusercontent.com/mdsanaullahsm/auraring-landing-page/main/products/lumina-dtc-ecommerce/cover-v2.png</image:loc>
-      <image:title>Lumina — Luxury DTC E-Commerce Web Template</image:title>
-      <image:caption>Lumina — Luxury DTC E-Commerce Web Template — Commercial Canva suite and digital product package by SM Studio.</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://raw.githubusercontent.com/mdsanaullahsm/auraring-landing-page/main/products/wealth-engine-5in1/cover-v2.png</image:loc>
-      <image:title>The 5-in-1 Wealth &amp; Net Worth OS (Mega-Bundle)</image:title>
-      <image:caption>The 5-in-1 Wealth &amp; Net Worth OS (Mega-Bundle) — Commercial Canva suite and digital product package by SM Studio.</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://raw.githubusercontent.com/mdsanaullahsm/auraring-landing-page/main/products/founder-pitch-5in1/cover-v2.png</image:loc>
-      <image:title>The 5-in-1 Silicon Valley Pitch Deck System (125 Slides)</image:title>
-      <image:caption>The 5-in-1 Silicon Valley Pitch Deck System (125 Slides) — Commercial Canva suite and digital product package by SM Studio.</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://raw.githubusercontent.com/mdsanaullahsm/auraring-landing-page/main/products/masterclass-deck-5in1/cover-v2.png</image:loc>
-      <image:title>The 5-in-1 Creator Masterclass &amp; Course Presentation Suite</image:title>
-      <image:caption>The 5-in-1 Creator Masterclass &amp; Course Presentation Suite — Commercial Canva suite and digital product package by SM Studio.</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://raw.githubusercontent.com/mdsanaullahsm/auraring-landing-page/main/products/wedding-suite-5in1/cover-v2.png</image:loc>
-      <image:title>The 5-in-1 Luxury Wedding Planner &amp; Stationery Suite</image:title>
-      <image:caption>The 5-in-1 Luxury Wedding Planner &amp; Stationery Suite — Commercial Canva suite and digital product package by SM Studio.</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://raw.githubusercontent.com/mdsanaullahsm/auraring-landing-page/main/products/fitness-protocol-5in1/cover-v2.png</image:loc>
-      <image:title>The 5-in-1 High-Performance Fitness &amp; Nutrition OS</image:title>
-      <image:caption>The 5-in-1 High-Performance Fitness &amp; Nutrition OS — Commercial Canva suite and digital product package by SM Studio.</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://raw.githubusercontent.com/mdsanaullahsm/auraring-landing-page/main/products/brand-guidelines-5in1/cover-v2.png</image:loc>
-      <image:title>The 5-in-1 Studio Brand Guidelines &amp; Identity Bible</image:title>
-      <image:caption>The 5-in-1 Studio Brand Guidelines &amp; Identity Bible — Commercial Canva suite and digital product package by SM Studio.</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://raw.githubusercontent.com/mdsanaullahsm/auraring-landing-page/main/products/viral-carousel-5in1/cover-v2.png</image:loc>
-      <image:title>The 5-in-1 Viral Carousel &amp; Content Growth System</image:title>
-      <image:caption>The 5-in-1 Viral Carousel &amp; Content Growth System — Commercial Canva suite and digital product package by SM Studio.</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://raw.githubusercontent.com/mdsanaullahsm/auraring-landing-page/main/products/client-pipeline-5in1/cover-v2.png</image:loc>
-      <image:title>The 5-in-1 Client Acquisition &amp; Deal Flow CRM</image:title>
-      <image:caption>The 5-in-1 Client Acquisition &amp; Deal Flow CRM — Commercial Canva suite and digital product package by SM Studio.</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://raw.githubusercontent.com/mdsanaullahsm/auraring-landing-page/main/products/executive-ats-resume-5in1/cover-v2.png</image:loc>
-      <image:title>The 5-in-1 C-Suite Executive Resume &amp; Portfolio System</image:title>
-      <image:caption>The 5-in-1 C-Suite Executive Resume &amp; Portfolio System — Commercial Canva suite and digital product package by SM Studio.</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://raw.githubusercontent.com/mdsanaullahsm/auraring-landing-page/main/products/chrono-developer-portfolio-theme/cover-v2.png</image:loc>
-      <image:title>Chrono — Minimalist Developer &amp; Designer Portfolio Theme</image:title>
-      <image:caption>Chrono — Minimalist Developer &amp; Designer Portfolio Theme — Commercial Canva suite and digital product package by SM Studio.</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://raw.githubusercontent.com/mdsanaullahsm/auraring-landing-page/main/products/podcast-launch-production-planner/cover-v2.png</image:loc>
+      <image:loc>https://mdsanaullahsm.github.io/products/19_podcast-launch-production-planner/cover-v2.png</image:loc>
       <image:title>The Broadcaster — Podcast Launch &amp; Production Planner</image:title>
-      <image:caption>The Broadcaster — Podcast Launch &amp; Production Planner — Commercial Canva suite and digital product package by SM Studio.</image:caption>
+      <image:caption>Launch &amp; monetize cleanly in 8 weeks: rebuilt 5-page zero-split studio planner, 9-directory RSS matrix, -16 LUFS gear guide &amp; Pre/Mid/Post CPM ad simulator.</image:caption>
     </image:image>
+    <image:image>
+      <image:loc>https://mdsanaullahsm.github.io/products/20_chrono-developer-portfolio-theme/cover-v2.png</image:loc>
+      <image:title>Chrono — Ultra-Minimalist Developer &amp; Consultant Portfolio</image:title>
+      <image:caption>Modular HTML5, external CSS3/JS &amp; 5 architecture SVGs with interactive topology case drawer, Rust/Go/TS filters, 182-cell commit grid &amp; Dark/Paper toggle.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://mdsanaullahsm.github.io/products/21_lumina-dtc-ecommerce/cover-v2.png</image:loc>
+      <image:title>Lumina — Luxury Skincare DTC E-Commerce Theme</image:title>
+      <image:caption>Conversion-engineered luxury skincare DTC storefront with modular HTML5, external CSS3/JS &amp; 5 custom clinical SVGs. Zero frameworks, instant load.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://mdsanaullahsm.github.io/products/22_wealth-engine-5in1/cover-v2.png</image:loc>
+      <image:title>The 5-in-1 Wealth &amp; Net Worth OS (Mega-Bundle)</image:title>
+      <image:caption>Command family-office net worth, 3.5% SWR FIRE runways &amp; tax shields with our zero-split 5-pg print book, 3-Tab Sheets (/copy), Google Slides &amp; 5 Word manuals.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://mdsanaullahsm.github.io/products/23_founder-pitch-5in1/cover-v2.png</image:loc>
+      <image:title>The 5-in-1 Silicon Valley Pitch System</image:title>
+      <image:caption>Raise Seed to Series A with our 10-slide Obsidian Venture Thesis PDF, populated Rule-of-40 benchmarks, 3-Tab Burn Multiple Sheets (/copy) &amp; 5 founder playbooks.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://mdsanaullahsm.github.io/products/24_masterclass-deck-5in1/cover-v2.png</image:loc>
+      <image:title>The 5-in-1 Masterclass &amp; Cohort Suite</image:title>
+      <image:caption>Convert live workshops cleanly with our rebuilt 8-slide Epiphany deck, 3-Tab Webinar ROAS Sheets (/copy), 10x Value Stack &amp; 5 student workbooks.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://mdsanaullahsm.github.io/products/25_wedding-suite-5in1/cover-v2.png</image:loc>
+      <image:title>The 5-in-1 Heirloom Wedding Planner &amp; Stationery Suite</image:title>
+      <image:caption>Orchestrate stress-free weddings with our rebuilt zero-split 6-pg heirloom workbook, 3-Tab Budget &amp; RSVP Sheets (/copy), Google Slides &amp; 5 planner docs.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://mdsanaullahsm.github.io/products/26_fitness-protocol-5in1/cover-v2.png</image:loc>
+      <image:title>The 5-in-1 High-Performance Fitness &amp; Nutrition OS</image:title>
+      <image:caption>Engineer 12-week hypertrophy, Big-5 e1RM progression &amp; HRV recovery with our printable protocol, dual .pptx, 3-Tab TDEE/Lift Sheets (/copy) &amp; 5 training docs.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://mdsanaullahsm.github.io/products/27_brand-guidelines-5in1/cover-v2.png</image:loc>
+      <image:title>The 5-in-1 Studio Brand Guidelines &amp; Identity Bible</image:title>
+      <image:caption>Deliver agency-grade visual identity systems with our 8-pg Brand Bible PDF, dual .pptx, 3-Tab WCAG Token &amp; Type Scale Sheets (/copy) &amp; 5 studio manuals.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://mdsanaullahsm.github.io/products/28_viral-carousel-5in1/cover-v2.png</image:loc>
+      <image:title>The 5-in-1 Viral Carousel &amp; Content Growth System</image:title>
+      <image:caption>Scale organic B2B authority with our 7-pg LinkedIn/IG carousel PDF, dual .pptx, 3-Tab Editorial &amp; Funnel ROI Sheets (/copy) &amp; 5 niche swipe playbooks.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://mdsanaullahsm.github.io/products/29_client-pipeline-5in1/cover-v2.png</image:loc>
+      <image:title>The 5-in-1 Client Acquisition &amp; Deal Flow CRM</image:title>
+      <image:caption>Close $6.5K–$12K retainers systematically with our 6-pg zero-split agency ops manual, dual .pptx, 3-Tab Weighted Deal CRM &amp; Margin Sheets (/copy) &amp; 5 sales docs.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://mdsanaullahsm.github.io/products/30_executive-resume-5in1/cover-v2.png</image:loc>
+      <image:title>The 5-in-1 C-Suite Executive Resume &amp; Portfolio System</image:title>
+      <image:caption>Win COO, CRO, CPO, CMO &amp; Board searches with ATS-clean executive layouts, dual .pptx, 3-Tab Equity &amp; Total Comp Sheets (/copy) &amp; 5 role templates.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://mdsanaullahsm.github.io/auraring-landing-page/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+    <image:image>
+      <image:loc>https://mdsanaullahsm.github.io/products/01_real-estate-marketing-kit/cover-v2.png</image:loc>
+      <image:title>The Estate — Luxury Real Estate Marketing &amp; Closing Suite</image:title>
+      <image:caption>Win more listings with a luxury IG flyer suite, a widescreen listing presentation, a 3-tab Marketing ROI &amp; VIP open-house pipeline model, and 5 realtor Word documents.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://mdsanaullahsm.github.io/products/02_auraring-landing-page/cover-v2.png</image:loc>
+      <image:title>AuraRing — Luxury Smart Health Ring Web Theme</image:title>
+      <image:caption>Clean modular storefront for DTC wearables: external style.css &amp; main.js, 10 intrinsic SVGs, 4 titanium finish switchers, 390px mobile-audited caliper &amp; NORDIC10 drawer.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://mdsanaullahsm.github.io/products/03_startup-pitch-deck/cover-v2.png</image:loc>
+      <image:title>The Pitch — Seed to Series A Startup Pitch Deck</image:title>
+      <image:caption>Institutional fundraising system with Canva-import 10-slide .pptx &amp; printable PDF, permanent Google Slides &amp; SaaS Cap Table (/copy), plus 5 distinct Investor Word/PDF docs.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://mdsanaullahsm.github.io/products/04_freelance-client-proposal/cover-v2.png</image:loc>
+      <image:title>The Close — Client Proposal &amp; SOW Suite</image:title>
+      <image:caption>Close $6.5K–$28.5K retainers with a Canva-import 5-slide proposal .pptx &amp; Google Slides (/copy), 5 distinct MSA/SOW/Change Order Word &amp; Fillable PDFs, plus 3-Tab Margin Excel.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://mdsanaullahsm.github.io/products/05_social-media-carousel-kit/cover-v2.png</image:loc>
+      <image:title>The Creator — Authority Carousel &amp; Hook Kit</image:title>
+      <image:caption>8-slide Canva-import 1080×1350 Authority Carousel .pptx &amp; PDF, permanent Google Slides &amp; 3-Tab ManyChat DM Funnel Sheets (/copy), plus 5 distinct Strategy Word/PDFs.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://mdsanaullahsm.github.io/products/06_nova-saas-theme/cover-v2.png</image:loc>
+      <image:title>Nova — Premium SaaS &amp; Tech Startup Landing Page</image:title>
+      <image:caption>Modular HTML5, external CSS3/JS dark &amp; light mode theme engineered for B2B SaaS, APIs, and dev tools. Includes interactive ROI pricing slider and telemetry preview.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://mdsanaullahsm.github.io/products/07_minimalist-habit-tracker/cover-v2.png</image:loc>
+      <image:title>Minimalist Daily Habit &amp; Goal Tracker 2026</image:title>
+      <image:caption>Scandinavian 90-day identity execution suite featuring Canva-ready 6-page printables (.pptx + PDF), 1-click Google Slides &amp; 3-Tab Habit Sheets, plus 5 Word &amp; Fillable PDFs.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://mdsanaullahsm.github.io/products/08_smallbiz-landing-kit/cover-v2.png</image:loc>
+      <image:title>Small Business Kit — 5 Responsive HTML Themes</image:title>
+      <image:caption>All-in-one modular website kit with 5 standalone niche starters for Creative Agencies, IT Advisors, Artisanal Bistros, Legal Counsel, and Custom Contractors.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://mdsanaullahsm.github.io/products/09_executive-ats-resume/cover-v2.png</image:loc>
+      <image:title>The Executive — Modern ATS-Friendly Resume Suite</image:title>
+      <image:caption>Engineered for 99.8% ATS parsing compliance and board readiness: Canva-ready 3-layout .pptx &amp; PDF, Google Slides &amp; 4-Yr Comp Sheets, plus 5 C-Suite Word &amp; Fillable PDFs.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://mdsanaullahsm.github.io/products/10_wedding-budget-simulator/cover-v2.png</image:loc>
+      <image:title>Wedding Budget &amp; Event Planning Spreadsheet</image:title>
+      <image:caption>Complete $65,000 event budgeting suite: Canva-ready editorial workbook (.pptx + PDF), 1-click Google Slides &amp; 3-Tab Catering Simulator Sheets, plus 5 planner Word &amp; Fillable PDFs.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://mdsanaullahsm.github.io/products/11_wealth-matrix-finance-tracker/cover-v2.png</image:loc>
+      <image:title>Wealth Matrix — Personal Net Worth &amp; Finance Tracker</image:title>
+      <image:caption>Command your $520K balance sheet, 50/20/30 payday cash flow, avalanche debt payoff &amp; 4% FIRE runway without expiring Canva Team links.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://mdsanaullahsm.github.io/products/12_course-master-presentation-deck/cover-v2.png</image:loc>
+      <image:title>Course Master — Flagship Workshop Slide Suite</image:title>
+      <image:caption>Package your signature workshop with an 8-page dark/copper Canva deck, complete 25-slide presenter script docs, Google Slides &amp; 8.37x+ ROAS funnel Sheets.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://mdsanaullahsm.github.io/products/13_monogram-wedding-stationery-suite/cover-v2.png</image:loc>
+      <image:title>The Monogram — Heirloom Wedding Stationery Suite</image:title>
+      <image:caption>Unified E&amp;J letterpress Save-the-Date, 5x7 invitation, weekend card &amp; RSVP suite across 300 DPI Canva PDF, Verified Figma, Google Slides &amp; 5 Word/PDFs.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://mdsanaullahsm.github.io/products/14_75-day-transformation-blueprint/cover-v2.png</image:loc>
+      <image:title>75-Day Transformation &amp; Performance Protocol</image:title>
+      <image:caption>Scandinavian Days 01–75 streak matrix paired with Katch-McArdle macro calibration (2,365 kcal), progressive hypertrophy &amp; thermal contrast tracking.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://mdsanaullahsm.github.io/products/15_apex-wealth-landing-theme/cover-v2.png</image:loc>
+      <image:title>Apex Wealth — Private Advisory Landing Theme</image:title>
+      <image:caption>Institutional family-office HTML5 theme with external CSS3/JS, 5 bespoke SVGs, Dark/Ivory toggle, interactive 10Y compounding calculator &amp; 390px drawer.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://mdsanaullahsm.github.io/products/16_brand-bible-guidelines-deck/cover-v2.png</image:loc>
+      <image:title>The Brand Bible — Minimalist Brand Identity &amp; Guidelines Suite</image:title>
+      <image:caption>Deliver agency-grade brand manuals fast: 8-page architectural Canva PDF, Google Slides, 3-Tab WCAG/Rollout Sheets (/copy), 5 Word manuals &amp; 89-field Fillable PDFs.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://mdsanaullahsm.github.io/products/17_creator-sponsorship-media-kit/cover-v2.png</image:loc>
+      <image:title>Creator Sponsorship &amp; Brand Deal Media Kit (2 &amp; 4 Pages)</image:title>
+      <image:caption>Close $2k-$10k brand deals cleanly: rebuilt 4-page creator media kit PDF, 3-tab CPM &amp; bundle rate calculator Sheets, outreach scripts &amp; usage IO agreements.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://mdsanaullahsm.github.io/products/18_solopreneur-crm-pipeline/cover-v2.png</image:loc>
+      <image:title>Solopreneur CRM &amp; Client Deal Flow Pipeline System</image:title>
+      <image:caption>Probability-weighted sales CRM pipeline, 100-pt BANT qualification scorecard, discovery call battlecard &amp; retainer expansion dashboard across Sheets &amp; Canva.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://mdsanaullahsm.github.io/products/19_podcast-launch-production-planner/cover-v2.png</image:loc>
+      <image:title>The Broadcaster — Podcast Launch &amp; Production Planner</image:title>
+      <image:caption>Launch &amp; monetize cleanly in 8 weeks: rebuilt 5-page zero-split studio planner, 9-directory RSS matrix, -16 LUFS gear guide &amp; Pre/Mid/Post CPM ad simulator.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://mdsanaullahsm.github.io/products/20_chrono-developer-portfolio-theme/cover-v2.png</image:loc>
+      <image:title>Chrono — Ultra-Minimalist Developer &amp; Consultant Portfolio</image:title>
+      <image:caption>Modular HTML5, external CSS3/JS &amp; 5 architecture SVGs with interactive topology case drawer, Rust/Go/TS filters, 182-cell commit grid &amp; Dark/Paper toggle.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://mdsanaullahsm.github.io/products/21_lumina-dtc-ecommerce/cover-v2.png</image:loc>
+      <image:title>Lumina — Luxury Skincare DTC E-Commerce Theme</image:title>
+      <image:caption>Conversion-engineered luxury skincare DTC storefront with modular HTML5, external CSS3/JS &amp; 5 custom clinical SVGs. Zero frameworks, instant load.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://mdsanaullahsm.github.io/products/22_wealth-engine-5in1/cover-v2.png</image:loc>
+      <image:title>The 5-in-1 Wealth &amp; Net Worth OS (Mega-Bundle)</image:title>
+      <image:caption>Command family-office net worth, 3.5% SWR FIRE runways &amp; tax shields with our zero-split 5-pg print book, 3-Tab Sheets (/copy), Google Slides &amp; 5 Word manuals.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://mdsanaullahsm.github.io/products/23_founder-pitch-5in1/cover-v2.png</image:loc>
+      <image:title>The 5-in-1 Silicon Valley Pitch System</image:title>
+      <image:caption>Raise Seed to Series A with our 10-slide Obsidian Venture Thesis PDF, populated Rule-of-40 benchmarks, 3-Tab Burn Multiple Sheets (/copy) &amp; 5 founder playbooks.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://mdsanaullahsm.github.io/products/24_masterclass-deck-5in1/cover-v2.png</image:loc>
+      <image:title>The 5-in-1 Masterclass &amp; Cohort Suite</image:title>
+      <image:caption>Convert live workshops cleanly with our rebuilt 8-slide Epiphany deck, 3-Tab Webinar ROAS Sheets (/copy), 10x Value Stack &amp; 5 student workbooks.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://mdsanaullahsm.github.io/products/25_wedding-suite-5in1/cover-v2.png</image:loc>
+      <image:title>The 5-in-1 Heirloom Wedding Planner &amp; Stationery Suite</image:title>
+      <image:caption>Orchestrate stress-free weddings with our rebuilt zero-split 6-pg heirloom workbook, 3-Tab Budget &amp; RSVP Sheets (/copy), Google Slides &amp; 5 planner docs.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://mdsanaullahsm.github.io/products/26_fitness-protocol-5in1/cover-v2.png</image:loc>
+      <image:title>The 5-in-1 High-Performance Fitness &amp; Nutrition OS</image:title>
+      <image:caption>Engineer 12-week hypertrophy, Big-5 e1RM progression &amp; HRV recovery with our printable protocol, dual .pptx, 3-Tab TDEE/Lift Sheets (/copy) &amp; 5 training docs.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://mdsanaullahsm.github.io/products/27_brand-guidelines-5in1/cover-v2.png</image:loc>
+      <image:title>The 5-in-1 Studio Brand Guidelines &amp; Identity Bible</image:title>
+      <image:caption>Deliver agency-grade visual identity systems with our 8-pg Brand Bible PDF, dual .pptx, 3-Tab WCAG Token &amp; Type Scale Sheets (/copy) &amp; 5 studio manuals.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://mdsanaullahsm.github.io/products/28_viral-carousel-5in1/cover-v2.png</image:loc>
+      <image:title>The 5-in-1 Viral Carousel &amp; Content Growth System</image:title>
+      <image:caption>Scale organic B2B authority with our 7-pg LinkedIn/IG carousel PDF, dual .pptx, 3-Tab Editorial &amp; Funnel ROI Sheets (/copy) &amp; 5 niche swipe playbooks.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://mdsanaullahsm.github.io/products/29_client-pipeline-5in1/cover-v2.png</image:loc>
+      <image:title>The 5-in-1 Client Acquisition &amp; Deal Flow CRM</image:title>
+      <image:caption>Close $6.5K–$12K retainers systematically with our 6-pg zero-split agency ops manual, dual .pptx, 3-Tab Weighted Deal CRM &amp; Margin Sheets (/copy) &amp; 5 sales docs.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://mdsanaullahsm.github.io/products/30_executive-resume-5in1/cover-v2.png</image:loc>
+      <image:title>The 5-in-1 C-Suite Executive Resume &amp; Portfolio System</image:title>
+      <image:caption>Win COO, CRO, CPO, CMO &amp; Board searches with ATS-clean executive layouts, dual .pptx, 3-Tab Equity &amp; Total Comp Sheets (/copy) &amp; 5 role templates.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://mdsanaullahsm.github.io/pin/01_real-estate-marketing-kit.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://mdsanaullahsm.github.io/products/01_real-estate-marketing-kit/pinterest-pin.png</image:loc>
+      <image:title>The Estate — Luxury Real Estate Marketing &amp; Closing Suite</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://mdsanaullahsm.github.io/pin/02_auraring-landing-page.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://mdsanaullahsm.github.io/products/02_auraring-landing-page/pinterest-pin.png</image:loc>
+      <image:title>AuraRing — Luxury Smart Health Ring Web Theme</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://mdsanaullahsm.github.io/pin/03_startup-pitch-deck.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://mdsanaullahsm.github.io/products/03_startup-pitch-deck/pinterest-pin.png</image:loc>
+      <image:title>The Pitch — Seed to Series A Startup Pitch Deck</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://mdsanaullahsm.github.io/pin/04_freelance-client-proposal.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://mdsanaullahsm.github.io/products/04_freelance-client-proposal/pinterest-pin.png</image:loc>
+      <image:title>The Close — Client Proposal &amp; SOW Suite</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://mdsanaullahsm.github.io/pin/05_social-media-carousel-kit.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://mdsanaullahsm.github.io/products/05_social-media-carousel-kit/pinterest-pin.png</image:loc>
+      <image:title>The Creator — Authority Carousel &amp; Hook Kit</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://mdsanaullahsm.github.io/pin/06_nova-saas-theme.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://mdsanaullahsm.github.io/products/06_nova-saas-theme/pinterest-pin.png</image:loc>
+      <image:title>Nova — Premium SaaS &amp; Tech Startup Landing Page</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://mdsanaullahsm.github.io/pin/07_minimalist-habit-tracker.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://mdsanaullahsm.github.io/products/07_minimalist-habit-tracker/pinterest-pin.png</image:loc>
+      <image:title>Minimalist Daily Habit &amp; Goal Tracker 2026</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://mdsanaullahsm.github.io/pin/08_smallbiz-landing-kit.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://mdsanaullahsm.github.io/products/08_smallbiz-landing-kit/pinterest-pin.png</image:loc>
+      <image:title>Small Business Kit — 5 Responsive HTML Themes</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://mdsanaullahsm.github.io/pin/09_executive-ats-resume.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://mdsanaullahsm.github.io/products/09_executive-ats-resume/pinterest-pin.png</image:loc>
+      <image:title>The Executive — Modern ATS-Friendly Resume Suite</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://mdsanaullahsm.github.io/pin/10_wedding-budget-simulator.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://mdsanaullahsm.github.io/products/10_wedding-budget-simulator/pinterest-pin.png</image:loc>
+      <image:title>Wedding Budget &amp; Event Planning Spreadsheet</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://mdsanaullahsm.github.io/pin/11_wealth-matrix-finance-tracker.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://mdsanaullahsm.github.io/products/11_wealth-matrix-finance-tracker/pinterest-pin.png</image:loc>
+      <image:title>Wealth Matrix — Personal Net Worth &amp; Finance Tracker</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://mdsanaullahsm.github.io/pin/12_course-master-presentation-deck.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://mdsanaullahsm.github.io/products/12_course-master-presentation-deck/pinterest-pin.png</image:loc>
+      <image:title>Course Master — Flagship Workshop Slide Suite</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://mdsanaullahsm.github.io/pin/13_monogram-wedding-stationery-suite.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://mdsanaullahsm.github.io/products/13_monogram-wedding-stationery-suite/pinterest-pin.png</image:loc>
+      <image:title>The Monogram — Heirloom Wedding Stationery Suite</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://mdsanaullahsm.github.io/pin/14_75-day-transformation-blueprint.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://mdsanaullahsm.github.io/products/14_75-day-transformation-blueprint/pinterest-pin.png</image:loc>
+      <image:title>75-Day Transformation &amp; Performance Protocol</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://mdsanaullahsm.github.io/pin/15_apex-wealth-landing-theme.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://mdsanaullahsm.github.io/products/15_apex-wealth-landing-theme/pinterest-pin.png</image:loc>
+      <image:title>Apex Wealth — Private Advisory Landing Theme</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://mdsanaullahsm.github.io/pin/16_brand-bible-guidelines-deck.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://mdsanaullahsm.github.io/products/16_brand-bible-guidelines-deck/pinterest-pin.png</image:loc>
+      <image:title>The Brand Bible — Minimalist Brand Identity &amp; Guidelines Suite</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://mdsanaullahsm.github.io/pin/17_creator-sponsorship-media-kit.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://mdsanaullahsm.github.io/products/17_creator-sponsorship-media-kit/pinterest-pin.png</image:loc>
+      <image:title>Creator Sponsorship &amp; Brand Deal Media Kit (2 &amp; 4 Pages)</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://mdsanaullahsm.github.io/pin/18_solopreneur-crm-pipeline.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://mdsanaullahsm.github.io/products/18_solopreneur-crm-pipeline/pinterest-pin.png</image:loc>
+      <image:title>Solopreneur CRM &amp; Client Deal Flow Pipeline System</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://mdsanaullahsm.github.io/pin/19_podcast-launch-production-planner.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://mdsanaullahsm.github.io/products/19_podcast-launch-production-planner/pinterest-pin.png</image:loc>
+      <image:title>The Broadcaster — Podcast Launch &amp; Production Planner</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://mdsanaullahsm.github.io/pin/20_chrono-developer-portfolio-theme.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://mdsanaullahsm.github.io/products/20_chrono-developer-portfolio-theme/pinterest-pin.png</image:loc>
+      <image:title>Chrono — Ultra-Minimalist Developer &amp; Consultant Portfolio</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://mdsanaullahsm.github.io/pin/21_lumina-dtc-ecommerce.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://mdsanaullahsm.github.io/products/21_lumina-dtc-ecommerce/pinterest-pin.png</image:loc>
+      <image:title>Lumina — Luxury Skincare DTC E-Commerce Theme</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://mdsanaullahsm.github.io/pin/22_wealth-engine-5in1.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://mdsanaullahsm.github.io/products/22_wealth-engine-5in1/pinterest-pin.png</image:loc>
+      <image:title>The 5-in-1 Wealth &amp; Net Worth OS (Mega-Bundle)</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://mdsanaullahsm.github.io/pin/23_founder-pitch-5in1.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://mdsanaullahsm.github.io/products/23_founder-pitch-5in1/pinterest-pin.png</image:loc>
+      <image:title>The 5-in-1 Silicon Valley Pitch System</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://mdsanaullahsm.github.io/pin/24_masterclass-deck-5in1.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://mdsanaullahsm.github.io/products/24_masterclass-deck-5in1/pinterest-pin.png</image:loc>
+      <image:title>The 5-in-1 Masterclass &amp; Cohort Suite</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://mdsanaullahsm.github.io/pin/25_wedding-suite-5in1.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://mdsanaullahsm.github.io/products/25_wedding-suite-5in1/pinterest-pin.png</image:loc>
+      <image:title>The 5-in-1 Heirloom Wedding Planner &amp; Stationery Suite</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://mdsanaullahsm.github.io/pin/26_fitness-protocol-5in1.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://mdsanaullahsm.github.io/products/26_fitness-protocol-5in1/pinterest-pin.png</image:loc>
+      <image:title>The 5-in-1 High-Performance Fitness &amp; Nutrition OS</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://mdsanaullahsm.github.io/pin/27_brand-guidelines-5in1.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://mdsanaullahsm.github.io/products/27_brand-guidelines-5in1/pinterest-pin.png</image:loc>
+      <image:title>The 5-in-1 Studio Brand Guidelines &amp; Identity Bible</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://mdsanaullahsm.github.io/pin/28_viral-carousel-5in1.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://mdsanaullahsm.github.io/products/28_viral-carousel-5in1/pinterest-pin.png</image:loc>
+      <image:title>The 5-in-1 Viral Carousel &amp; Content Growth System</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://mdsanaullahsm.github.io/pin/29_client-pipeline-5in1.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://mdsanaullahsm.github.io/products/29_client-pipeline-5in1/pinterest-pin.png</image:loc>
+      <image:title>The 5-in-1 Client Acquisition &amp; Deal Flow CRM</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://mdsanaullahsm.github.io/pin/30_executive-resume-5in1.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://mdsanaullahsm.github.io/products/30_executive-resume-5in1/pinterest-pin.png</image:loc>
+      <image:title>The 5-in-1 C-Suite Executive Resume &amp; Portfolio System</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://mdsanaullahsm.github.io/terms.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.50</priority>
+  </url>
+  <url>
+    <loc>https://mdsanaullahsm.github.io/privacy.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.50</priority>
+  </url>
+  <url>
+    <loc>https://mdsanaullahsm.github.io/refunds.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.50</priority>
   </url>
 </urlset>

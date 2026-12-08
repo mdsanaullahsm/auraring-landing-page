@@ -2,7 +2,9 @@
 User-agent: *
 Allow: /
 Allow: /products/
+Allow: /pin/
 Allow: /sitemap.xml
 
 # Sitemaps
+Sitemap: https://mdsanaullahsm.github.io/sitemap.xml
 Sitemap: https://mdsanaullahsm.github.io/auraring-landing-page/sitemap.xml
