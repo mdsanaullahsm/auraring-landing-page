@@ -4,9 +4,10 @@ Welcome to **SM Studio**, an independent design & engineering studio crafting co
 
 ---
 
-### 🌐 Official Storefront
-Explore our complete collection of 20 live production systems with interactive slide previews and instant commercial licensing:
-👉 **[Visit SM Studio Live Storefront](https://mdsanaullahsm.github.io/auraring-landing-page/)**
+### 🌐 Official Storefronts
+Explore our complete collection of 30 live production systems with interactive slide previews and instant commercial licensing:
+- 👉 **[SM Studio Flagship Domain](https://mdsanaullahsm.github.io/)**
+- 👉 **[SM Studio Project Storefront](https://mdsanaullahsm.github.io/auraring-landing-page/)**
 
 ---
 

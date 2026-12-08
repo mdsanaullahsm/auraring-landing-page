@@ -25,6 +25,9 @@ Commercial-License.txt
 
 # Sensitive configs, blueprints & internal scripts
 GEMINI.md
+AUDIT_REPORT_BN.md
+Logo.png
+Logo 1.jpg
 *.py
 *-demo.html
 documentation/
