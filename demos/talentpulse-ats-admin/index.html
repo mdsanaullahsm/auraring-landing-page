@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Recruiting Command Overview (Interactive Live Demo) — TalentPulse ATS</title>
+  <style>/* TalentPulse ATS — Self-Contained Production Tailwind-Token Stylesheet (Zero CDN) */
+:root, [data-theme="light"] {
+  --bg: #F3F6FA;
+  --surface: #FFFFFF;
+  --surface-alt: #EEF2F7;
+  --sidebar: #0F172A;
+  --sidebar-ink: #E2E8F0;
+  --accent: #2563EB;
+  --accent-soft: #DBEAFE;
+  --accent2: #059669;
+  --ink: #0F172A;
+  --muted: #475569;
+  --border: #DCE3EE;
+  --ok: #15803D;
+  --ok-bg: #DCFCE7;
+  --warn: #B45309;
+  --warn-bg: #FEF3C7;
+  --bad: #B91C1C;
+  --bad-bg: #FEE2E2;
+  --shadow: 0 2px 10px rgba(15, 23, 42, 0.05);
+}
+[data-theme="dark"] {
+  --bg: #090E1A;
+  --surface: #111A2E;
+  --surface-alt: #18243E;
+  --sidebar: #060912;
+  --sidebar-ink: #E2E8F0;
+  --accent: #3B82F6;
+  --accent-soft: rgba(59,130,246,0.18);
+  --accent2: #10B981;
+  --ink: #F8FAFC;
+  --muted: #94A3B8;
+  --border: #233250;
+  --ok: #4ADE80;
+  --ok-bg: rgba(34, 197, 94, 0.16);
+  --warn: #FBBF24;
+  --warn-bg: rgba(245, 158, 11, 0.16);
+  --bad: #F87171;
+  --bad-bg: rgba(239, 68, 68, 0.16);
+  --shadow: 0 6px 24px rgba(0, 0, 0, 0.35);
+}
+*, *::before, *::after { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: var(--bg); color: var(--ink); font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; font-size: 14px; line-height: 1.5; }
+a { color: inherit; text-decoration: none; }
+h1, h2, h3, .font-display { font-family: 'Segoe UI', system-ui, sans-serif; margin: 0; letter-spacing: -0.015em; }
+.app-shell { display: flex; min-height: 100vh; }
+.sidebar { width: 256px; flex-shrink: 0; background: var(--sidebar); color: var(--sidebar-ink); border-right: 1px solid var(--border); display: flex; flex-direction: column; padding: 18px 14px; position: sticky; top: 0; height: 100vh; overflow-y: auto; }
+.brand-box { display: flex; align-items: center; gap: 10px; padding: 8px 10px 18px; border-bottom: 1px solid rgba(255,255,255,0.1); margin-bottom: 14px; }
+.brand-mark { width: 34px; height: 34px; border-radius: 9px; background: var(--accent); color: #fff; display: grid; place-items: center; font-weight: 800; font-size: 15px; }
+.nav-sec-lbl { font-size: 10.5px; text-transform: uppercase; letter-spacing: 0.09em; opacity: 0.55; padding: 10px 10px 6px; font-weight: 700; }
+.nav-link { display: flex; align-items: center; justify-content: space-between; padding: 8px 11px; border-radius: 8px; margin-bottom: 3px; font-weight: 500; font-size: 13px; color: var(--sidebar-ink); opacity: 0.84; transition: 0.15s; cursor: pointer; }
+.nav-link:hover { background: rgba(255,255,255,0.08); opacity: 1; }
+.nav-link.active { background: var(--accent); color: #fff; opacity: 1; font-weight: 600; }
+.nav-badge { font-size: 11px; padding: 1px 7px; border-radius: 999px; background: rgba(255,255,255,0.16); }
+.main-col { flex: 1; min-width: 0; display: flex; flex-direction: column; }
+.topbar { height: 64px; background: var(--surface); border-bottom: 1px solid var(--border); padding: 0 26px; display: flex; align-items: center; justify-content: space-between; position: sticky; top: 0; z-index: 20; }
+.search-box { display: flex; align-items: center; gap: 8px; background: var(--surface-alt); border: 1px solid var(--border); border-radius: 9px; padding: 7px 12px; width: 320px; }
+.search-box input { border: 0; background: transparent; color: var(--ink); outline: none; width: 100%; font-size: 13px; }
+.topbar-actions { display: flex; align-items: center; gap: 10px; }
+.page-body { padding: 24px 28px 36px; max-width: 1460px; width: 100%; margin: 0 auto; }
+.page-head { display: flex; align-items: flex-end; justify-content: space-between; gap: 16px; margin-bottom: 20px; flex-wrap: wrap; }
+.page-title { font-size: 24px; font-weight: 700; color: var(--ink); }
+.page-sub { color: var(--muted); font-size: 13px; margin-top: 3px; }
+.grid-4 { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; margin-bottom: 20px; }
+.grid-3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; margin-bottom: 20px; }
+.grid-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin-bottom: 20px; }
+.grid-2-1 { display: grid; grid-template-columns: 1.65fr 1fr; gap: 18px; margin-bottom: 20px; }
+.card { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 18px 20px; box-shadow: var(--shadow); }
+.kpi-lbl { font-size: 11.5px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); }
+.kpi-val { font-size: 27px; font-weight: 800; color: var(--ink); margin: 6px 0 4px; font-family: 'Segoe UI', system-ui, sans-serif; }
+.kpi-delta { font-size: 12px; font-weight: 600; color: var(--ok); }
+.btn { display: inline-flex; align-items: center; gap: 6px; padding: 8px 14px; border-radius: 8px; border: 1px solid var(--border); background: var(--surface); color: var(--ink); font-weight: 600; font-size: 12.5px; cursor: pointer; }
+.btn:hover { border-color: var(--accent); }
+.btn-primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+.btn-sm { padding: 5px 10px; font-size: 12px; }
+.pill { display: inline-flex; align-items: center; padding: 3px 9px; border-radius: 999px; font-size: 11.5px; font-weight: 600; background: var(--accent-soft); color: var(--accent); }
+.pill-ok { background: var(--ok-bg); color: var(--ok); }
+.pill-warn { background: var(--warn-bg); color: var(--warn); }
+.pill-bad { background: var(--bad-bg); color: var(--bad); }
+.tbl-wrap { overflow-x: auto; }
+table.data-tbl { width: 100%; border-collapse: collapse; }
+table.data-tbl th { text-align: left; font-size: 11px; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); padding: 10px 12px; border-bottom: 1px solid var(--border); background: var(--surface-alt); }
+table.data-tbl td { padding: 11px 12px; border-bottom: 1px solid var(--border); font-size: 13px; color: var(--ink); vertical-align: middle; }
+table.data-tbl tr:hover td { background: var(--surface-alt); }
+.bar-track { width: 100%; height: 8px; border-radius: 999px; background: var(--surface-alt); overflow: hidden; }
+.bar-fill { height: 100%; border-radius: 999px; background: var(--accent); }
+.kanban-board { display: grid; grid-template-columns: repeat(5, minmax(210px, 1fr)); gap: 14px; overflow-x: auto; padding-bottom: 8px; }
+.kanban-col { background: var(--surface-alt); border: 1px solid var(--border); border-radius: 12px; padding: 12px; }
+.kanban-card { background: var(--surface); border: 1px solid var(--border); border-radius: 9px; padding: 11px; margin-bottom: 10px; box-shadow: var(--shadow); }
+.cal-grid { display: grid; grid-template-columns: 90px repeat(6, minmax(140px, 1fr)); border: 1px solid var(--border); border-radius: 10px; overflow: hidden; }
+.cal-cell { padding: 8px 10px; border-right: 1px solid var(--border); border-bottom: 1px solid var(--border); min-height: 58px; font-size: 12px; background: var(--surface); }
+.cal-hdr { background: var(--surface-alt); font-weight: 700; min-height: auto; text-align: center; }
+.appt-chip { background: var(--accent-soft); border-left: 3px solid var(--accent); padding: 4px 6px; border-radius: 5px; font-weight: 600; font-size: 11.5px; }
+.split-auth { display: grid; grid-template-columns: 1.1fr 1fr; min-height: 100vh; }
+.auth-hero { background: var(--sidebar); color: var(--sidebar-ink); padding: 56px; display: flex; flex-direction: column; justify-content: space-between; }
+.auth-panel { background: var(--bg); display: flex; align-items: center; justify-content: center; padding: 40px; }
+.input-fld { width: 100%; padding: 9px 12px; border: 1px solid var(--border); border-radius: 8px; background: var(--surface); color: var(--ink); font-size: 13px; margin-top: 5px; }
+.modal-backdrop { position: fixed; inset: 0; background: rgba(15, 23, 42, 0.58); display: none; align-items: center; justify-content: center; z-index: 60; padding: 20px; }
+.modal-backdrop.open { display: flex; }
+.modal-box { background: var(--surface); border: 1px solid var(--border); border-radius: 14px; max-width: 540px; width: 100%; padding: 24px; box-shadow: 0 24px 60px rgba(0,0,0,0.35); }
+.drawer { position: fixed; top: 0; right: -460px; width: 440px; max-width: 95vw; height: 100vh; background: var(--surface); border-left: 1px solid var(--border); z-index: 70; padding: 24px; overflow-y: auto; transition: right 0.2s ease; box-shadow: -12px 0 40px rgba(0,0,0,0.22); }
+.drawer.open { right: 0; }
+.toast { position: fixed; bottom: 22px; right: 22px; background: var(--sidebar); color: #fff; padding: 11px 16px; border-radius: 9px; font-weight: 600; font-size: 13px; border-left: 4px solid var(--accent); display: none; z-index: 80; }
+.toast.show { display: block; }
+@media (max-width: 1100px) { .grid-4 { grid-template-columns: repeat(2, 1fr); } .grid-2-1, .grid-3 { grid-template-columns: 1fr; } }
+@media (max-width: 820px) { .sidebar { display: none; } .split-auth { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<div class="app-shell">
+  <aside class="sidebar">
+    <div class="brand-box">
+      <div class="brand-mark">TP</div>
+      <div>
+        <div class="font-display" style="font-weight:700;font-size:15px;">TalentPulse ATS</div>
+        <div style="font-size:11px;opacity:0.65;">Enterprise Recruiting Admin</div>
+      </div>
+    </div>
+    <div class="nav-sec-lbl">RECRUITING CORE</div><a class="nav-link active" href="index.html"><span>Hiring Overview</span><span class="nav-badge">Live</span></a><div class="nav-link" onclick="openDemoRouteModal('Open Requisitions', 'jobs.html')">Open Requisitions<span class="nav-badge">42</span></div><div class="nav-link" onclick="openDemoRouteModal('Candidate Pool', 'candidates.html')">Candidate Pool<span class="nav-badge">1,284</span></div><div class="nav-link" onclick="openDemoRouteModal('ATS Pipeline Kanban', 'kanban.html')">ATS Pipeline Kanban<span class="nav-badge">5</span></div><div class="nav-sec-lbl">ASSESSMENT & OFFERS</div><div class="nav-link" onclick="openDemoRouteModal('Candidate 360 Dossier', 'profile.html')">Candidate 360 Dossier</div><div class="nav-link" onclick="openDemoRouteModal('Interview Schedule', 'interviews.html')">Interview Schedule<span class="nav-badge">14</span></div><div class="nav-link" onclick="openDemoRouteModal('Offer & Equity Calc', 'offers.html')">Offer & Equity Calc<span class="nav-badge">8</span></div><div class="nav-link" onclick="openDemoRouteModal('Recruiter Inbox', 'messages.html')">Recruiter Inbox<span class="nav-badge">6</span></div><div class="nav-sec-lbl">PORTAL OPERATIONS</div><div class="nav-link" onclick="openDemoRouteModal('Employer Accounts', 'employers.html')">Employer Accounts<span class="nav-badge">28</span></div><div class="nav-link" onclick="openDemoRouteModal('Source & Funnel ROI', 'analytics.html')">Source & Funnel ROI</div><div class="nav-link" onclick="openDemoRouteModal('Workspace & RBAC', 'settings.html')">Workspace & RBAC</div><div class="nav-link" onclick="openDemoRouteModal('SSO Login View', 'login.html')">SSO Login View</div>
+    <div style="margin-top:auto;padding:12px;border-radius:10px;background:rgba(255,255,255,0.06);font-size:11.5px;">
+      <div style="font-weight:700;">Workspace Status</div>
+      <div style="opacity:0.75;margin-top:2px;">42 Open Reqs  •  99.4% SLA Uptime</div>
+    </div>
+  </aside>
+  <div class="main-col">
+    <header class="topbar">
+      <div class="search-box">
+        <span style="opacity:0.6;">&#128269;</span>
+        <input id="globalSearch" type="text" placeholder="Search requisitions, candidates or skillsets..." oninput="filterTableRows('globalSearch','stageFilter','mainTable')">
+      </div>
+      <div class="topbar-actions">
+        <button type="button" class="btn" onclick="toggleAdminTheme()"><span id="themeToggleLbl">Dark Mode</span></button>
+        <button class="btn btn-primary" onclick="openModal('newReqModal')">+ New Requisition</button>
+        <div style="width:34px;height:34px;border-radius:999px;background:var(--accent);color:#fff;display:grid;place-items:center;font-weight:700;font-size:12px;">HR</div>
+      </div>
+    </header>
+    <main class="page-body">
+      <div class="page-head">
+        <div>
+          <h1 class="page-title">Recruiting Command Overview (Interactive Live Demo)</h1>
+          <div class="page-sub">Switch Light/Dark mode, filter priority requisitions, inspect candidate drawer, or test the + New Requisition workflow.</div>
+        </div>
+      </div>
+      
+    <div class="grid-4">
+      <div class="card"><div class="kpi-lbl">Active Requisitions</div><div class="kpi-val">42 Roles</div><div class="kpi-delta">+6 added this sprint</div></div>
+      <div class="card"><div class="kpi-lbl">Candidates in Pipeline</div><div class="kpi-val">1,284</div><div class="kpi-delta">94.2% screener SLA</div></div>
+      <div class="card"><div class="kpi-lbl">Median Time-to-Hire</div><div class="kpi-val">26 Days</div><div class="kpi-delta">-8 days vs Q1 baseline</div></div>
+      <div class="card"><div class="kpi-lbl">Offer Acceptance Rate</div><div class="kpi-val">88.5%</div><div class="kpi-delta">$4,180 avg cost-per-hire</div></div>
+    </div>
+    <div class="grid-2-1">
+      <div class="card">
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;">
+          <h2 class="font-display" style="font-size:17px;">Monthly Qualified Pipeline vs. Hires Closed</h2>
+          <span class="pill">H1 2026 Velocity</span>
+        </div>
+        <svg viewBox="0 0 364 176" style="width:100%;height:185px;color:var(--ink)"><line x1="16" y1="145" x2="349" y2="145" stroke="var(--border)"/><rect x="28" y="72" width="15" height="73" rx="3" fill="#2563EB"/><rect x="45" y="125" width="15" height="20" rx="3" fill="#059669" opacity="0.82"/><text x="44" y="164" font-size="10" text-anchor="middle" fill="currentColor" opacity="0.68">Jan</text><rect x="82" y="63" width="15" height="82" rx="3" fill="#2563EB"/><rect x="99" y="120" width="15" height="25" rx="3" fill="#059669" opacity="0.82"/><text x="98" y="164" font-size="10" text-anchor="middle" fill="currentColor" opacity="0.68">Feb</text><rect x="136" y="48" width="15" height="97" rx="3" fill="#2563EB"/><rect x="153" y="112" width="15" height="33" rx="3" fill="#059669" opacity="0.82"/><text x="152" y="164" font-size="10" text-anchor="middle" fill="currentColor" opacity="0.68">Mar</text><rect x="190" y="56" width="15" height="89" rx="3" fill="#2563EB"/><rect x="207" y="117" width="15" height="28" rx="3" fill="#059669" opacity="0.82"/><text x="206" y="164" font-size="10" text-anchor="middle" fill="currentColor" opacity="0.68">Apr</text><rect x="244" y="35" width="15" height="110" rx="3" fill="#2563EB"/><rect x="261" y="106" width="15" height="39" rx="3" fill="#059669" opacity="0.82"/><text x="260" y="164" font-size="10" text-anchor="middle" fill="currentColor" opacity="0.68">May</text><rect x="298" y="21" width="15" height="124" rx="3" fill="#2563EB"/><rect x="315" y="101" width="15" height="44" rx="3" fill="#059669" opacity="0.82"/><text x="314" y="164" font-size="10" text-anchor="middle" fill="currentColor" opacity="0.68">Jun</text></svg>
+      </div>
+      <div class="card">
+        <h2 class="font-display" style="font-size:17px;margin-bottom:14px;">Offer Conversion by Source</h2>
+        <div style="display:flex;align-items:center;gap:22px;flex-wrap:wrap;"><svg width="160" height="160" viewBox="0 0 160 160"><circle r="54" cx="80" cy="80" fill="transparent" stroke="#2563EB" stroke-width="20" stroke-dasharray="142.50 339.29" stroke-dashoffset="-0.00" transform="rotate(-90 80 80)"/><circle r="54" cx="80" cy="80" fill="transparent" stroke="#059669" stroke-width="20" stroke-dasharray="95.00 339.29" stroke-dashoffset="-142.50" transform="rotate(-90 80 80)"/><circle r="54" cx="80" cy="80" fill="transparent" stroke="#0F172A" stroke-width="20" stroke-dasharray="61.07 339.29" stroke-dashoffset="-237.50" transform="rotate(-90 80 80)"/><circle r="54" cx="80" cy="80" fill="transparent" stroke="#F59E0B" stroke-width="20" stroke-dasharray="40.72 339.29" stroke-dashoffset="-298.58" transform="rotate(-90 80 80)"/><text x="80" y="84" text-anchor="middle" font-size="16" font-weight="800" fill="var(--ink)">100%</text></svg><div style="flex:1;min-width:170px;"><div style="display:flex;align-items:center;justify-content:space-between;font-size:12.5px;padding:4px 0;"><span><span style="display:inline-block;width:10px;height:10px;border-radius:3px;background:#2563EB;margin-right:7px;"></span>LinkedIn / Direct</span><strong>42%</strong></div><div style="display:flex;align-items:center;justify-content:space-between;font-size:12.5px;padding:4px 0;"><span><span style="display:inline-block;width:10px;height:10px;border-radius:3px;background:#059669;margin-right:7px;"></span>Employee Referrals</span><strong>28%</strong></div><div style="display:flex;align-items:center;justify-content:space-between;font-size:12.5px;padding:4px 0;"><span><span style="display:inline-block;width:10px;height:10px;border-radius:3px;background:#0F172A;margin-right:7px;"></span>Executive Search</span><strong>18%</strong></div><div style="display:flex;align-items:center;justify-content:space-between;font-size:12.5px;padding:4px 0;"><span><span style="display:inline-block;width:10px;height:10px;border-radius:3px;background:#F59E0B;margin-right:7px;"></span>University / Events</span><strong>12%</strong></div></div></div>
+      </div>
+    </div>
+    <div class="card">
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;gap:12px;flex-wrap:wrap;">
+        <h2 class="font-display" style="font-size:17px;">Priority Hiring Requisitions &amp; Pipeline Health</h2>
+        <select id="stageFilter" class="btn" onchange="filterTableRows('globalSearch','stageFilter','mainTable')">
+          <option value="all">All Stages</option>
+          <option value="final panel">Final Panel</option>
+          <option value="offer stage">Offer Stage</option>
+          <option value="tech review">Tech Review</option>
+        </select>
+      </div>
+      <div class="tbl-wrap">
+        <table id="mainTable" class="data-tbl">
+          <thead><tr><th>Req ID</th><th>Role &amp; Dept</th><th>Volume</th><th>Base Band</th><th>Stage</th><th>SLA Fill</th><th>Action</th></tr></thead>
+          <tbody><tr data-cat="final panel"><td><strong>REQ-408</strong></td><td>Principal Distributed Systems Eng<div style="font-size:11.5px;color:var(--muted)">Core Platform</div></td><td>142 Applicants</td><td><strong>$210k - $245k</strong></td><td><span class="pill pill-ok">Final Panel</span></td><td><div class="bar-track" style="width:90px;"><div class="bar-fill" style="width:96%"></div></div></td><td><button class="btn btn-sm" onclick="openDrawer('Principal Distributed Systems Eng', 'REQ-408 • Core Platform', '<p><strong>Compensation:</strong> $210k - $245k</p><p><strong>Pipeline Load:</strong> 142 Applicants</p><p><strong>Hiring SLA Health:</strong> 96% on track.</p>')">Inspect</button></td></tr><tr data-cat="offer stage"><td><strong>REQ-412</strong></td><td>VP Product Growth & Monetization<div style="font-size:11.5px;color:var(--muted)">Product</div></td><td>88 Applicants</td><td><strong>$230k - $265k</strong></td><td><span class="pill pill-ok">Offer Stage</span></td><td><div class="bar-track" style="width:90px;"><div class="bar-fill" style="width:94%"></div></div></td><td><button class="btn btn-sm" onclick="openDrawer('VP Product Growth & Monetization', 'REQ-412 • Product', '<p><strong>Compensation:</strong> $230k - $265k</p><p><strong>Pipeline Load:</strong> 88 Applicants</p><p><strong>Hiring SLA Health:</strong> 94% on track.</p>')">Inspect</button></td></tr><tr data-cat="tech review"><td><strong>REQ-419</strong></td><td>Senior Quantitative Risk Analyst<div style="font-size:11.5px;color:var(--muted)">FinTech Ops</div></td><td>64 Applicants</td><td><strong>$165k - $190k</strong></td><td><span class="pill pill-warn">Tech Review</span></td><td><div class="bar-track" style="width:90px;"><div class="bar-fill" style="width:89%"></div></div></td><td><button class="btn btn-sm" onclick="openDrawer('Senior Quantitative Risk Analyst', 'REQ-419 • FinTech Ops', '<p><strong>Compensation:</strong> $165k - $190k</p><p><strong>Pipeline Load:</strong> 64 Applicants</p><p><strong>Hiring SLA Health:</strong> 89% on track.</p>')">Inspect</button></td></tr><tr data-cat="screened"><td><strong>REQ-423</strong></td><td>Enterprise Account Executive (EMEA)<div style="font-size:11.5px;color:var(--muted)">Revenue</div></td><td>117 Applicants</td><td><strong>$155k + OTE</strong></td><td><span class="pill pill">Screened</span></td><td><div class="bar-track" style="width:90px;"><div class="bar-fill" style="width:91%"></div></div></td><td><button class="btn btn-sm" onclick="openDrawer('Enterprise Account Executive (EMEA)', 'REQ-423 • Revenue', '<p><strong>Compensation:</strong> $155k + OTE</p><p><strong>Pipeline Load:</strong> 117 Applicants</p><p><strong>Hiring SLA Health:</strong> 91% on track.</p>')">Inspect</button></td></tr><tr data-cat="urgent"><td><strong>REQ-427</strong></td><td>Clinical AI Compliance Lead<div style="font-size:11.5px;color:var(--muted)">Legal & Trust</div></td><td>39 Applicants</td><td><strong>$185k - $210k</strong></td><td><span class="pill pill-bad">Urgent</span></td><td><div class="bar-track" style="width:90px;"><div class="bar-fill" style="width:84%"></div></div></td><td><button class="btn btn-sm" onclick="openDrawer('Clinical AI Compliance Lead', 'REQ-427 • Legal & Trust', '<p><strong>Compensation:</strong> $185k - $210k</p><p><strong>Pipeline Load:</strong> 39 Applicants</p><p><strong>Hiring SLA Health:</strong> 84% on track.</p>')">Inspect</button></td></tr></tbody>
+        </table>
+      </div>
+    </div>
+    
+    </main>
+  </div>
+</div>
+
+<div id="detailDrawer" class="drawer">
+  <div style="display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:14px;">
+    <div>
+      <h2 id="drawerTitle" class="font-display" style="font-size:20px;">Record</h2>
+      <div id="drawerSub" style="color:var(--muted);font-size:12.5px;margin-top:2px;"></div>
+    </div>
+    <button class="btn btn-sm" onclick="closeDrawer()">Close</button>
+  </div>
+  <div id="drawerBody"></div>
+</div>
+
+
+<div id="newReqModal" class="modal-backdrop" onclick="if(event.target===this)closeModal('newReqModal')">
+  <div class="modal-box">
+    <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;">
+      <h2 class="font-display" style="font-size:20px;">Create New Job Requisition</h2>
+      <button class="btn btn-sm" onclick="closeModal('newReqModal')">Close</button>
+    </div>
+    <div style="display:grid;gap:12px;">
+      <div><label style="font-weight:600;font-size:12px;">Role Title</label><input id="reqTitleIn" class="input-fld" value="Staff Security Architect"></div>
+      <div class="grid-2" style="margin-bottom:0;">
+        <div><label style="font-weight:600;font-size:12px;">Department</label><input id="reqDeptIn" class="input-fld" value="Platform Security"></div>
+        <div><label style="font-weight:600;font-size:12px;">Target Base Band</label><input id="reqSalIn" class="input-fld" value="$195k - $225k"></div>
+      </div>
+      <button class="btn btn-primary" onclick="addReqRowDemo()">Publish Requisition to Tracker</button>
+    </div>
+  </div>
+</div>
+
+<div id="demoRouteModal" class="modal-backdrop" onclick="if(event.target===this)closeModal('demoRouteModal')">
+  <div class="modal-box">
+    <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;">
+      <span class="pill">MULTI-PAGE PACKAGE MODULE</span>
+      <button class="btn btn-sm" onclick="closeModal('demoRouteModal')">Close</button>
+    </div>
+    <h2 id="demoRouteTitle" class="font-display" style="font-size:21px;margin-bottom:8px;">Page Preview</h2>
+    <p id="demoRouteDesc" style="color:var(--muted);margin-bottom:16px;"></p>
+    <div style="background:var(--surface-alt);border:1px solid var(--border);border-radius:10px;padding:14px;font-size:12.5px;margin-bottom:16px;">
+      <strong>Protected 1-Page Live Preview:</strong> All 12 interconnected HTML5 workflow pages (Kanban board, Candidate 360 dossier, Interview Matrix, Offer Equity Calculator, Employers, Analytics, Inbox, Settings &amp; Auth), full compiled CSS, interactive JS, Tailwind config &amp; Excel Hiring Model are delivered inside the complete download ZIP.
+    </div>
+    <button class="btn btn-primary" onclick="closeModal('demoRouteModal')">Continue Exploring Overview</button>
+  </div>
+</div>
+
+<div id="appToast" class="toast">Updated</div>
+<script>/* Self-Contained Interactive Admin Controller (Light/Dark + Filters + Modals + Kanban + Calculators) */
+(function () {
+  function applyTheme(theme) {
+    document.documentElement.setAttribute('data-theme', theme);
+    try { localStorage.setItem('sm_admin_theme', theme); } catch (e) {}
+    var lbl = document.getElementById('themeToggleLbl');
+    if (lbl) lbl.textContent = theme === 'dark' ? 'Light Mode' : 'Dark Mode';
+  }
+
+  var params = new URLSearchParams(window.location.search);
+  var urlTheme = params.get('theme');
+  var saved = null;
+  try { saved = localStorage.getItem('sm_admin_theme'); } catch (e) {}
+  applyTheme(urlTheme === 'dark' || urlTheme === 'light' ? urlTheme : (saved || 'light'));
+
+  window.toggleAdminTheme = function () {
+    var cur = document.documentElement.getAttribute('data-theme') || 'light';
+    applyTheme(cur === 'dark' ? 'light' : 'dark');
+  };
+
+  window.showToast = function (msg) {
+    var t = document.getElementById('appToast');
+    if (!t) return;
+    t.textContent = msg;
+    t.classList.add('show');
+    clearTimeout(window._toastT);
+    window._toastT = setTimeout(function () { t.classList.remove('show'); }, 2800);
+  };
+
+  window.openModal = function (id) {
+    var el = document.getElementById(id);
+    if (el) el.classList.add('open');
+  };
+
+  window.closeModal = function (id) {
+    var el = document.getElementById(id);
+    if (el) el.classList.remove('open');
+  };
+
+  window.openDrawer = function (title, sub, metaHtml) {
+    var dr = document.getElementById('detailDrawer');
+    if (!dr) return;
+    document.getElementById('drawerTitle').textContent = title || 'Record Details';
+    document.getElementById('drawerSub').textContent = sub || '';
+    document.getElementById('drawerBody').innerHTML = metaHtml || '';
+    dr.classList.add('open');
+  };
+
+  window.closeDrawer = function () {
+    var dr = document.getElementById('detailDrawer');
+    if (dr) dr.classList.remove('open');
+  };
+
+  window.filterTableRows = function (inputId, selectId, tableId) {
+    var q = (document.getElementById(inputId)?.value || '').toLowerCase();
+    var cat = (document.getElementById(selectId)?.value || 'all').toLowerCase();
+    var rows = document.querySelectorAll('#' + tableId + ' tbody tr');
+    rows.forEach(function (tr) {
+      var txt = tr.textContent.toLowerCase();
+      var rcat = (tr.getAttribute('data-cat') || 'all').toLowerCase();
+      var okQ = !q || txt.indexOf(q) !== -1;
+      var okC = cat === 'all' || rcat === cat;
+      tr.style.display = (okQ && okC) ? '' : 'none';
+    });
+  };
+
+  window.moveKanbanCard = function (btn, nextColId) {
+    var card = btn.closest('.kanban-card');
+    var target = document.getElementById(nextColId);
+    if (!card || !target) return;
+    target.querySelector('.kanban-list').appendChild(card);
+    document.querySelectorAll('.kanban-col').forEach(function (col) {
+      var cnt = col.querySelectorAll('.kanban-card').length;
+      var badge = col.querySelector('.col-cnt');
+      if (badge) badge.textContent = cnt;
+    });
+    showToast('Stage updated cleanly');
+  };
+
+  window.recalcOfferComp = function () {
+    var base = parseFloat(document.getElementById('compBase')?.value || '0');
+    var bonusPct = parseFloat(document.getElementById('compBonus')?.value || '0');
+    var eqAnnual = parseFloat(document.getElementById('compEquity')?.value || '0');
+    var signon = parseFloat(document.getElementById('compSignon')?.value || '0');
+    var total = base + (base * bonusPct / 100.0) + eqAnnual + signon;
+    var out = document.getElementById('compTotalOut');
+    if (out) out.textContent = '$' + Math.round(total).toLocaleString();
+  };
+
+  window.posCart = [];
+  window.addToPosCart = function (name, price) {
+    window.posCart.push({ name: name, price: price });
+    window.renderPosCart();
+    showToast(name + ' added to checkout');
+  };
+  window.setTipPct = function (pct) {
+    window._posTipPct = pct;
+    window.renderPosCart();
+  };
+  window.renderPosCart = function () {
+    var box = document.getElementById('posCartItems');
+    if (!box) return;
+    var tipPct = window._posTipPct != null ? window._posTipPct : 18;
+    var sub = 0;
+    box.innerHTML = window.posCart.map(function (it, idx) {
+      sub += it.price;
+      return '<div style="display:flex;justify-content:space-between;padding:6px 0;border-bottom:1px solid var(--border)"><span>' + it.name + '</span><strong>$' + it.price.toFixed(2) + '</strong></div>';
+    }).join('') || '<div style="color:var(--muted);padding:10px 0;">Select a treatment or retail item on the left.</div>';
+    var tax = sub * 0.0825;
+    var tip = sub * (tipPct / 100.0);
+    var tot = sub + tax + tip;
+    if (document.getElementById('posSub')) document.getElementById('posSub').textContent = '$' + sub.toFixed(2);
+    if (document.getElementById('posTax')) document.getElementById('posTax').textContent = '$' + tax.toFixed(2);
+    if (document.getElementById('posTip')) document.getElementById('posTip').textContent = '$' + tip.toFixed(2) + ' (' + tipPct + '%)';
+    if (document.getElementById('posGrand')) document.getElementById('posGrand').textContent = '$' + tot.toFixed(2);
+  };
+})();
+
+window.openDemoRouteModal = function(title, href) {
+  document.getElementById('demoRouteTitle').textContent = title + ' (' + href + ')';
+  document.getElementById('demoRouteDesc').textContent = 'Interactive ' + title + ' workspace including domain tables, live action controls, Light/Dark styling, and W3C Tailwind tokens.';
+  openModal('demoRouteModal');
+};
+window.addReqRowDemo = function() {
+  var t = document.getElementById('reqTitleIn').value || 'Senior Engineer';
+  var d = document.getElementById('reqDeptIn').value || 'Engineering';
+  var s = document.getElementById('reqSalIn').value || '$180k - $210k';
+  var tb = document.querySelector('#mainTable tbody');
+  if (tb) {
+    var tr = document.createElement('tr');
+    tr.innerHTML = '<td><strong>REQ-499</strong></td><td>' + t + '<div style="font-size:11.5px;color:var(--muted)">' + d + '</div></td><td>New</td><td><strong>' + s + '</strong></td><td><span class="pill pill-ok">Live Added</span></td><td><div class="bar-track" style="width:90px;"><div class="bar-fill" style="width:100%"></div></div></td><td><button class="btn btn-sm">Inspect</button></td>';
+    tb.prepend(tr);
+  }
+  closeModal('newReqModal');
+  showToast('New requisition added live to preview table');
+};
+</script>
+</body>
+</html>
