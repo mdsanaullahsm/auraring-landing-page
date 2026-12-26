@@ -36,6 +36,23 @@
     .btn-buy { background:var(--ink); color:#F7F4ED; }
     .btn-preview { background:var(--sand); color:var(--ink); border:1px solid var(--hairline); }
   </style>
+    <!-- Google Analytics 4 (Visitor & Click Tracking) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-RJRKR3RWNK"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-RJRKR3RWNK');
+        document.addEventListener('click', function(e) {
+            var a = e.target && e.target.closest ? e.target.closest('a[href*="gumroad.com/l/"]') : null;
+            if (a) {
+                gtag('event', 'begin_checkout', {
+                    item_url: a.href,
+                    link_text: (a.innerText || '').trim().slice(0, 80)
+                });
+            }
+        });
+    </script>
 </head>
 <body>
   <main class="bridge">

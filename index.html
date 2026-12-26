@@ -11,12 +11,14 @@
     <meta name="author" content="MD Sanaullah Mondol (SM Studio)">
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
     <meta name="language" content="English">
-    <link rel="canonical" href="https://mdsanaullahsm.github.io/auraring-landing-page/">
+    <link rel="canonical" href="https://mdsanaullahsm.github.io/">
+    <meta name="google-site-verification" content="tBRb5j9eP59aW70COwLJ-mqIqBX-8wY5RcXYL8LIbt4">
+    <meta name="p:domain_verify" content="2ebfd4df85c1ac53ad80172991165b2e"/>
 
     <!-- Open Graph / Facebook / LinkedIn / Pinterest -->
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="SM Studio">
-    <meta property="og:url" content="https://mdsanaullahsm.github.io/auraring-landing-page/">
+    <meta property="og:url" content="https://mdsanaullahsm.github.io/">
     <meta property="og:title" content="SM Studio — Commercial Canva Suites, Web Systems & 5-in-1 Mega-Bundles">
     <meta property="og:description" content="Shop 35 premium digital systems, investor pitch decks, personal finance spreadsheets, and responsive web themes. Includes Word, Fillable PDF, Google Docs/Sheets, and Canva formats.">
     <meta property="og:image" content="https://raw.githubusercontent.com/mdsanaullahsm/auraring-landing-page/main/preview-cover.png">
@@ -2064,6 +2066,24 @@
             margin: 0 4px;
         }
 </style>
+    <!-- Google Analytics 4 (Visitor & Click Tracking) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-RJRKR3RWNK"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-RJRKR3RWNK');
+        window.__smTrackPreview = function(id) { gtag('event', 'preview_open', { item_id: id }); };
+        document.addEventListener('click', function(e) {
+            var a = e.target && e.target.closest ? e.target.closest('a[href*="gumroad.com/l/"]') : null;
+            if (a) {
+                gtag('event', 'begin_checkout', {
+                    item_url: a.href,
+                    link_text: (a.innerText || '').trim().slice(0, 80)
+                });
+            }
+        });
+    </script>
 </head>
 <body>
 
@@ -3315,6 +3335,7 @@
     <script>
         // Category Filter
         function filterCatalog(category, buttonEl) {
+            if (typeof gtag === 'function') gtag('event', 'filter_catalog', { category: category });
             if (buttonEl) {
                 document.querySelectorAll('.filter-pill').forEach(btn => btn.classList.remove('active'));
                 buttonEl.classList.add('active');
@@ -3693,6 +3714,7 @@
         }, { passive: false });
 
         function openSlidePreview(productId) {
+            if (window.__smTrackPreview) window.__smTrackPreview(productId);
             const data = CANVA_PREVIEWS[productId] || CANVA_PREVIEWS[productId.replace(/^\d{2}_/, '')];
             if (!data) return;
             currentPreview = data;
