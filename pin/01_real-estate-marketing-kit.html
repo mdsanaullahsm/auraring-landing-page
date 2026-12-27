@@ -373,8 +373,25 @@
       }
     });
     document.addEventListener('DOMContentLoaded', function() {
+      // Multi-origin resilient media fallback (github.io -> raw.githubusercontent.com -> local relative path)
+      document.querySelectorAll('img[data-raw]').forEach(function(img) {
+        var step = 0;
+        img.addEventListener('error', function() {
+          step += 1;
+          if (step === 1 && img.dataset.raw) {
+            img.src = img.dataset.raw;
+          } else if (step === 2 && img.dataset.local) {
+            img.src = img.dataset.local;
+          }
+        });
+      });
       var v = document.getElementById('promoVideo');
       if (v) {
+        var posterTest = new Image();
+        posterTest.onerror = function() {
+          v.poster = 'https://raw.githubusercontent.com/mdsanaullahsm/auraring-landing-page/main/products/01_real-estate-marketing-kit/cover-v2.png';
+        };
+        posterTest.src = v.poster;
         var logged = false;
         v.addEventListener('play', function() {
           if (!logged) {
@@ -390,9 +407,9 @@
   <header class="topbar">
     <div class="wrap topbar-inner">
       <nav class="breadcrumb" aria-label="Breadcrumb">
-        <a href="../index.html">SM Studio</a>
+        <a href="https://mdsanaullahsm.github.io/">SM Studio</a>
         <span>/</span>
-        <a href="../index.html#card-01">Real Estate Templates</a>
+        <a href="https://mdsanaullahsm.github.io/#card-01">Real Estate Templates</a>
         <span>/</span>
         <strong>The Estate (SKU #01)</strong>
       </nav>
@@ -402,7 +419,7 @@
 
   <main class="wrap">
     <article class="hero-card">
-      <img class="pin-img" src="../products/01_real-estate-marketing-kit/pinterest-pin.png?v=5" alt="The Estate Luxury Real Estate Marketing & Closing Suite overview pin" width="1000" height="1500" />
+      <img class="pin-img" src="https://mdsanaullahsm.github.io/products/01_real-estate-marketing-kit/pinterest-pin.png?v=6" data-raw="https://raw.githubusercontent.com/mdsanaullahsm/auraring-landing-page/main/products/01_real-estate-marketing-kit/pinterest-pin.png" data-local="../products/01_real-estate-marketing-kit/pinterest-pin.png" alt="The Estate Luxury Real Estate Marketing & Closing Suite overview pin" decoding="async" width="1000" height="1500" />
       <div>
         <div class="pill-row">
           <span class="pill">SKU #01 &bull; 6-Pillar Suite</span>
@@ -435,7 +452,10 @@
       <h2>See Every Asset Inside The Estate Before You Buy</h2>
       <p class="section-lead">Preview the dual Light &amp; Dark listing decks, Instagram marketing pack, editorial guidebook, fillable realtor forms, automated net-sheet workbook, and bonus vertical video reels in action.</p>
       <div class="video-shell">
-        <video id="promoVideo" controls playsinline preload="metadata" poster="../products/01_real-estate-marketing-kit/cover-v2.png" src="../products/01_real-estate-marketing-kit/promo-showcase.mp4">
+        <video id="promoVideo" controls playsinline preload="auto" poster="https://mdsanaullahsm.github.io/products/01_real-estate-marketing-kit/cover-v2.png?v=6">
+          <source src="https://mdsanaullahsm.github.io/products/01_real-estate-marketing-kit/promo-showcase.mp4?v=6" type="video/mp4" />
+          <source src="https://raw.githubusercontent.com/mdsanaullahsm/auraring-landing-page/main/products/01_real-estate-marketing-kit/promo-showcase.mp4" type="video/mp4" />
+          <source src="../products/01_real-estate-marketing-kit/promo-showcase.mp4" type="video/mp4" />
           Your browser does not support embedded HTML5 video.
         </video>
       </div>
@@ -521,43 +541,43 @@
       <p class="section-lead">Every preview below shows real rendered artwork from The Estate suite&mdash;crafted for strong typographic hierarchy, calm luxury whitespace, and immediate readability on laptops, tablets, and printed brochures.</p>
       <div class="gallery-grid">
         <figure class="slide-item">
-          <img src="../products/01_real-estate-marketing-kit/slides/slide_1.jpg" alt="The Estate luxury real estate marketing suite hero cover featuring Light Cashmere and Dark Obsidian listing presentation decks" loading="lazy" width="1280" height="800" />
+          <img src="https://mdsanaullahsm.github.io/products/01_real-estate-marketing-kit/slides/slide_1.jpg?v=6" data-raw="https://raw.githubusercontent.com/mdsanaullahsm/auraring-landing-page/main/products/01_real-estate-marketing-kit/slides/slide_1.jpg" data-local="../products/01_real-estate-marketing-kit/slides/slide_1.jpg" alt="The Estate luxury real estate marketing suite hero cover featuring Light Cashmere and Dark Obsidian listing presentation decks" decoding="async" width="1280" height="800" />
           <figcaption>Preview 01 of 10 &mdash; The Estate luxury real estate marketing suite hero cover featuring Light Cashmere and Dark Obsidian listing presentation decks</figcaption>
         </figure>
         <figure class="slide-item">
-          <img src="../products/01_real-estate-marketing-kit/slides/slide_2.jpg" alt="Complete 6-pillar deliverable overview showing 48 listing slides, 20 social templates, guidebook, forms, Excel, and 3 villa reels" loading="lazy" width="1280" height="800" />
+          <img src="https://mdsanaullahsm.github.io/products/01_real-estate-marketing-kit/slides/slide_2.jpg?v=6" data-raw="https://raw.githubusercontent.com/mdsanaullahsm/auraring-landing-page/main/products/01_real-estate-marketing-kit/slides/slide_2.jpg" data-local="../products/01_real-estate-marketing-kit/slides/slide_2.jpg" alt="Complete 6-pillar deliverable overview showing 48 listing slides, 20 social templates, guidebook, forms, Excel, and 3 villa reels" decoding="async" width="1280" height="800" />
           <figcaption>Preview 02 of 10 &mdash; Complete 6-pillar deliverable overview showing 48 listing slides</figcaption>
         </figure>
         <figure class="slide-item">
-          <img src="../products/01_real-estate-marketing-kit/slides/slide_3.jpg" alt="Light Cashmere 24-slide widescreen 16:9 luxury listing presentation preview for coastal and estate brokerage pitches" loading="lazy" width="1280" height="800" />
+          <img src="https://mdsanaullahsm.github.io/products/01_real-estate-marketing-kit/slides/slide_3.jpg?v=6" data-raw="https://raw.githubusercontent.com/mdsanaullahsm/auraring-landing-page/main/products/01_real-estate-marketing-kit/slides/slide_3.jpg" data-local="../products/01_real-estate-marketing-kit/slides/slide_3.jpg" alt="Light Cashmere 24-slide widescreen 16:9 luxury listing presentation preview for coastal and estate brokerage pitches" decoding="async" width="1280" height="800" />
           <figcaption>Preview 03 of 10 &mdash; Light Cashmere 24-slide widescreen 16:9 luxury listing presentation preview for coastal and estate brokerage pitches</figcaption>
         </figure>
         <figure class="slide-item">
-          <img src="../products/01_real-estate-marketing-kit/slides/slide_4.jpg" alt="Dark Obsidian 24-slide evening keynote real estate listing presentation designed for architectural trophy properties" loading="lazy" width="1280" height="800" />
+          <img src="https://mdsanaullahsm.github.io/products/01_real-estate-marketing-kit/slides/slide_4.jpg?v=6" data-raw="https://raw.githubusercontent.com/mdsanaullahsm/auraring-landing-page/main/products/01_real-estate-marketing-kit/slides/slide_4.jpg" data-local="../products/01_real-estate-marketing-kit/slides/slide_4.jpg" alt="Dark Obsidian 24-slide evening keynote real estate listing presentation designed for architectural trophy properties" decoding="async" width="1280" height="800" />
           <figcaption>Preview 04 of 10 &mdash; Dark Obsidian 24-slide evening keynote real estate listing presentation designed for architectural trophy properties</figcaption>
         </figure>
         <figure class="slide-item">
-          <img src="../products/01_real-estate-marketing-kit/slides/slide_5.jpg" alt="Post-NAR commission transparency, 3-comp CMA pricing matrix, and interactive neighborhood map slide layouts" loading="lazy" width="1280" height="800" />
+          <img src="https://mdsanaullahsm.github.io/products/01_real-estate-marketing-kit/slides/slide_5.jpg?v=6" data-raw="https://raw.githubusercontent.com/mdsanaullahsm/auraring-landing-page/main/products/01_real-estate-marketing-kit/slides/slide_5.jpg" data-local="../products/01_real-estate-marketing-kit/slides/slide_5.jpg" alt="Post-NAR commission transparency, 3-comp CMA pricing matrix, and interactive neighborhood map slide layouts" decoding="async" width="1280" height="800" />
           <figcaption>Preview 05 of 10 &mdash; Post-NAR commission transparency</figcaption>
         </figure>
         <figure class="slide-item">
-          <img src="../products/01_real-estate-marketing-kit/slides/slide_6.jpg" alt="20 real estate social and print templates including 8 Instagram 4:5 carousel slides, 6 9:16 stories, brochures, and postcards" loading="lazy" width="1280" height="800" />
+          <img src="https://mdsanaullahsm.github.io/products/01_real-estate-marketing-kit/slides/slide_6.jpg?v=6" data-raw="https://raw.githubusercontent.com/mdsanaullahsm/auraring-landing-page/main/products/01_real-estate-marketing-kit/slides/slide_6.jpg" data-local="../products/01_real-estate-marketing-kit/slides/slide_6.jpg" alt="20 real estate social and print templates including 8 Instagram 4:5 carousel slides, 6 9:16 stories, brochures, and postcards" decoding="async" width="1280" height="800" />
           <figcaption>Preview 06 of 10 &mdash; 20 real estate social and print templates including 8 Instagram 4:5 carousel slides</figcaption>
         </figure>
         <figure class="slide-item">
-          <img src="../products/01_real-estate-marketing-kit/slides/slide_7.jpg" alt="12-page luxury seller preparation and buyer closing guidebook editorial page preview" loading="lazy" width="1280" height="800" />
+          <img src="https://mdsanaullahsm.github.io/products/01_real-estate-marketing-kit/slides/slide_7.jpg?v=6" data-raw="https://raw.githubusercontent.com/mdsanaullahsm/auraring-landing-page/main/products/01_real-estate-marketing-kit/slides/slide_7.jpg" data-local="../products/01_real-estate-marketing-kit/slides/slide_7.jpg" alt="12-page luxury seller preparation and buyer closing guidebook editorial page preview" decoding="async" width="1280" height="800" />
           <figcaption>Preview 07 of 10 &mdash; 12-page luxury seller preparation and buyer closing guidebook editorial page preview</figcaption>
         </figure>
         <figure class="slide-item">
-          <img src="../products/01_real-estate-marketing-kit/slides/slide_8.jpg" alt="5 editable Word realtor templates paired with 5 fillable AcroForm PDF forms totaling 190 interactive fields" loading="lazy" width="1280" height="800" />
+          <img src="https://mdsanaullahsm.github.io/products/01_real-estate-marketing-kit/slides/slide_8.jpg?v=6" data-raw="https://raw.githubusercontent.com/mdsanaullahsm/auraring-landing-page/main/products/01_real-estate-marketing-kit/slides/slide_8.jpg" data-local="../products/01_real-estate-marketing-kit/slides/slide_8.jpg" alt="5 editable Word realtor templates paired with 5 fillable AcroForm PDF forms totaling 190 interactive fields" decoding="async" width="1280" height="800" />
           <figcaption>Preview 08 of 10 &mdash; 5 editable Word realtor templates paired with 5 fillable AcroForm PDF forms totaling 190 interactive fields</figcaption>
         </figure>
         <figure class="slide-item">
-          <img src="../products/01_real-estate-marketing-kit/slides/slide_9.jpg" alt="4-tab automated real estate Excel and Google Sheets model for Seller Net Sheet, CMA, and commission splits" loading="lazy" width="1280" height="800" />
+          <img src="https://mdsanaullahsm.github.io/products/01_real-estate-marketing-kit/slides/slide_9.jpg?v=6" data-raw="https://raw.githubusercontent.com/mdsanaullahsm/auraring-landing-page/main/products/01_real-estate-marketing-kit/slides/slide_9.jpg" data-local="../products/01_real-estate-marketing-kit/slides/slide_9.jpg" alt="4-tab automated real estate Excel and Google Sheets model for Seller Net Sheet, CMA, and commission splits" decoding="async" width="1280" height="800" />
           <figcaption>Preview 09 of 10 &mdash; 4-tab automated real estate Excel and Google Sheets model for Seller Net Sheet</figcaption>
         </figure>
         <figure class="slide-item">
-          <img src="../products/01_real-estate-marketing-kit/slides/slide_10.jpg" alt="3 copyright-free text-free 9:16 vertical luxury villa video reels bonus pack and visual upload quick-start guide" loading="lazy" width="1280" height="800" />
+          <img src="https://mdsanaullahsm.github.io/products/01_real-estate-marketing-kit/slides/slide_10.jpg?v=6" data-raw="https://raw.githubusercontent.com/mdsanaullahsm/auraring-landing-page/main/products/01_real-estate-marketing-kit/slides/slide_10.jpg" data-local="../products/01_real-estate-marketing-kit/slides/slide_10.jpg" alt="3 copyright-free text-free 9:16 vertical luxury villa video reels bonus pack and visual upload quick-start guide" decoding="async" width="1280" height="800" />
           <figcaption>Preview 10 of 10 &mdash; 3 copyright-free text-free 9:16 vertical luxury villa video reels bonus pack and visual upload quick-start guide</figcaption>
         </figure>
       </div>
@@ -653,7 +673,7 @@
       </details>
       <details class="faq-item">
         <summary>How do I receive the files, and what is your refund policy?</summary>
-        <p>Immediately after checkout on Gumroad you receive instant access to the complete organized ZIP package with a step-by-step quick-start guide. Because this is an instant digital download, please review our complete refund terms at <a href="../refunds.html">SM Studio Refund Policy</a> before purchasing.</p>
+        <p>Immediately after checkout on Gumroad you receive instant access to the complete organized ZIP package with a step-by-step quick-start guide. Because this is an instant digital download, please review our complete refund terms at <a href="https://mdsanaullahsm.github.io/refunds.html">SM Studio Refund Policy</a> before purchasing.</p>
       </details>
       </div>
     </section>
@@ -663,19 +683,19 @@
       <p>Download all 6 pillars of The Estate today for a one-time $29 payment (70% off $97 regular value) with instant delivery and commercial use rights.</p>
       <div class="cta-row" style="justify-content:center; margin-bottom:0;">
         <a class="btn btn-buy" href="https://mdsanaullahsm.gumroad.com/l/ynnwrn">Get Instant Access &mdash; $29 (70% OFF)</a>
-        <a class="btn btn-preview" href="../index.html#card-01">Back to Full 35-Product Catalog &nearr;</a>
+        <a class="btn btn-preview" href="https://mdsanaullahsm.github.io/#card-01">Back to Full 35-Product Catalog &nearr;</a>
       </div>
     </section>
 
     <footer>
       <div>
-        <a href="../index.html">SM Studio Home</a>
-        <a href="../index.html#card-01">Catalog #01</a>
+        <a href="https://mdsanaullahsm.github.io/">SM Studio Home</a>
+        <a href="https://mdsanaullahsm.github.io/#card-01">Catalog #01</a>
         <a href="https://www.behance.net/gallery/260502611/The-Estate-Luxury-Real-Estate-Marketing-Suite" rel="noopener noreferrer">Behance Case Study</a>
         <a href="https://www.pinterest.com/pin/793618765632547608/" rel="noopener noreferrer">Pinterest Showcase</a>
-        <a href="../terms.html">Terms</a>
-        <a href="../privacy.html">Privacy</a>
-        <a href="../refunds.html">Refunds</a>
+        <a href="https://mdsanaullahsm.github.io/terms.html">Terms</a>
+        <a href="https://mdsanaullahsm.github.io/privacy.html">Privacy</a>
+        <a href="https://mdsanaullahsm.github.io/refunds.html">Refunds</a>
       </div>
       <div>&copy; 2026 SM Studio &bull; MD Sanaullah Mondol</div>
     </footer>
